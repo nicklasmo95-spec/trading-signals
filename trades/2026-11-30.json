@@ -1,0 +1,83 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T21:05:14+00:00",
+  "trades": [
+    {
+      "time": "2026-11-30T14:31:03.510294",
+      "type": "SELL",
+      "ticker": "HAS",
+      "price": 109.21,
+      "amount": 372.0
+    },
+    {
+      "time": "2026-11-30T14:31:06.524246",
+      "type": "SELL",
+      "ticker": "MDT",
+      "price": 95.49,
+      "amount": 434.0
+    },
+    {
+      "time": "2026-11-30T14:31:09.352512",
+      "type": "SELL",
+      "ticker": "WST",
+      "price": 366.55,
+      "amount": 110.0
+    },
+    {
+      "time": "2026-11-30T14:32:19.236442",
+      "type": "BUY",
+      "ticker": "MDT",
+      "price": 95.49,
+      "amount": 438.0
+    },
+    {
+      "time": "2026-11-30T14:32:22.232518",
+      "type": "BUY",
+      "ticker": "HAS",
+      "price": 109.21,
+      "amount": 382.0
+    },
+    {
+      "time": "2026-11-30T14:32:25.543795",
+      "type": "BUY",
+      "ticker": "HRL",
+      "price": 22.75,
+      "amount": 1837.0
+    },
+    {
+      "time": "2026-11-30T14:33:33.425881",
+      "type": "BUY",
+      "ticker": "WST",
+      "price": 366.55,
+      "amount": 114.0
+    },
+    {
+      "time": "2026-11-30T14:43:22.105771",
+      "type": "BUY",
+      "ticker": "EBAY",
+      "price": 113.5,
+      "amount": 367.0
+    },
+    {
+      "time": "2026-11-30T14:46:42.225508",
+      "type": "BUY",
+      "ticker": "KDP",
+      "price": 35.56,
+      "amount": 1174.0
+    },
+    {
+      "time": "2026-11-30T18:16:35.677941",
+      "type": "SELL",
+      "ticker": "HAS",
+      "price": 111.23,
+      "amount": 382.0
+    },
+    {
+      "time": "2026-11-30T18:39:14.810491",
+      "type": "SELL",
+      "ticker": "SJM",
+      "price": 130.0,
+      "amount": 322.0
+    }
+  ]
+}
