@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T21:05:57+00:00",
+  "trades": [
+    {
+      "time": "2026-12-01T14:30:30.836139",
+      "type": "BUY",
+      "ticker": "VEEV",
+      "price": 264.77,
+      "amount": 158.0
+    },
+    {
+      "time": "2026-12-01T14:30:34.246240",
+      "type": "BUY",
+      "ticker": "KO",
+      "price": 96.02,
+      "amount": 435.0
+    },
+    {
+      "time": "2026-12-01T14:30:38.523524",
+      "type": "BUY",
+      "ticker": "TSN",
+      "price": 62.79,
+      "amount": 666.0
+    },
+    {
+      "time": "2026-12-01T14:37:14.958786",
+      "type": "BUY",
+      "ticker": "KR",
+      "price": 67.1,
+      "amount": 622.0
+    },
+    {
+      "time": "2026-12-01T14:39:29.752574",
+      "type": "BUY",
+      "ticker": "FE",
+      "price": 46.97,
+      "amount": 889.0
+    },
+    {
+      "time": "2026-12-01T14:46:02.565341",
+      "type": "SELL",
+      "ticker": "MDT",
+      "price": 95.5,
+      "amount": 438.0
+    },
+    {
+      "time": "2026-12-01T14:46:05.378847",
+      "type": "SELL",
+      "ticker": "WST",
+      "price": 376.2,
+      "amount": 114.0
+    },
+    {
+      "time": "2026-12-01T14:46:09.628559",
+      "type": "SELL",
+      "ticker": "FE",
+      "price": 47.28,
+      "amount": 889.0
+    },
+    {
+      "time": "2026-12-01T14:47:19.032549",
+      "type": "BUY",
+      "ticker": "MDT",
+      "price": 95.29,
+      "amount": 438.0
+    },
+    {
+      "time": "2026-12-01T14:51:44.612269",
+      "type": "BUY",
+      "ticker": "KIM",
+      "price": 25.43,
+      "amount": 1641.0
+    },
+    {
+      "time": "2026-12-01T14:56:08.117451",
+      "type": "BUY",
+      "ticker": "FE",
+      "price": 46.93,
+      "amount": 889.0
+    },
+    {
+      "time": "2026-12-01T16:12:48.488081",
+      "type": "BUY",
+      "ticker": "WRB",
+      "price": 77.37,
+      "amount": 539.0
+    },
+    {
+      "time": "2026-12-01T17:24:06.587891",
+      "type": "BUY",
+      "ticker": "HIG",
+      "price": 136.17,
+      "amount": 306.0
+    },
+    {
+      "time": "2026-12-01T17:25:15.079573",
+      "type": "BUY",
+      "ticker": "PGR",
+      "price": 228.56,
+      "amount": 182.0
+    },
+    {
+      "time": "2026-12-01T17:57:08.684060",
+      "type": "BUY",
+      "ticker": "AZO",
+      "price": 3239.33,
+      "amount": 12.0
+    }
+  ]
+}
