@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T11:01:34+00:00",
+  "rule": "RSI-2 < 10 og kurs > SMA200 udloeser koeb; listen er de 20 laveste RSI-2 over SMA200",
+  "candidates": [
+    {
+      "rank": 1,
+      "ticker": "MDT",
+      "rsi2": 1.03,
+      "close": 93.11,
+      "sma200": 87.09,
+      "pct_over_sma200": 6.91,
+      "buy_signal_now": true
+    },
+    {
+      "rank": 2,
+      "ticker": "ACGL",
+      "rsi2": 3.81,
+      "close": 105.62,
+      "sma200": 98.19,
+      "pct_over_sma200": 7.57,
+      "buy_signal_now": true
+    },
+    {
+      "rank": 3,
+      "ticker": "HRL",
+      "rsi2": 4.99,
+      "close": 22.2,
+      "sma200": 22.13,
+      "pct_over_sma200": 0.3,
+      "buy_signal_now": true
+    },
+    {
+      "rank": 4,
+      "ticker": "CAH",
+      "rsi2": 5.12,
+      "close": 265.27,
+      "sma200": 227.57,
+      "pct_over_sma200": 16.57,
+      "buy_signal_now": true
+    },
+    {
+      "rank": 5,
+      "ticker": "KO",
+      "rsi2": 5.17,
+      "close": 93.98,
+      "sma200": 83.36,
+      "pct_over_sma200": 12.74,
+      "buy_signal_now": true
+    },
+    {
+      "rank": 6,
+      "ticker": "TSN",
+      "rsi2": 6.53,
+      "close": 61.65,
+      "sma200": 58.33,
+      "pct_over_sma200": 5.7,
+      "buy_signal_now": true
+    },
+    {
+      "rank": 7,
+      "ticker": "MCK",
+      "rsi2": 7.09,
+      "close": 1044.68,
+      "sma200": 881.78,
+      "pct_over_sma200": 18.47,
+      "buy_signal_now": true
+    },
+    {
+      "rank": 8,
+      "ticker": "MSFT",
+      "rsi2": 7.21,
+      "close": 475.46,
+      "sma200": 444.52,
+      "pct_over_sma200": 6.96,
+      "buy_signal_now": true
+    },
+    {
+      "rank": 9,
+      "ticker": "WRB",
+      "rsi2": 7.99,
+      "close": 76.85,
+      "sma200": 69.76,
+      "pct_over_sma200": 10.16,
+      "buy_signal_now": true
+    },
+    {
+      "rank": 10,
+      "ticker": "CL",
+      "rsi2": 8.11,
+      "close": 97.12,
+      "sma200": 89.76,
+      "pct_over_sma200": 8.2,
+      "buy_signal_now": true
+    },
+    {
+      "rank": 11,
+      "ticker": "KIM",
+      "rsi2": 8.37,
+      "close": 25.18,
+      "sma200": 23.67,
+      "pct_over_sma200": 6.37,
+      "buy_signal_now": true
+    },
+    {
+      "rank": 12,
+      "ticker": "EBAY",
+      "rsi2": 8.45,
+      "close": 109.0,
+      "sma200": 106.63,
+      "pct_over_sma200": 2.22,
+      "buy_signal_now": true
+    },
+    {
+      "rank": 13,
+      "ticker": "KR",
+      "rsi2": 8.45,
+      "close": 66.31,
+      "sma200": 63.31,
+      "pct_over_sma200": 4.73,
+      "buy_signal_now": true
+    },
+    {
+      "rank": 14,
+      "ticker": "BR",
+      "rsi2": 8.7,
+      "close": 180.66,
+      "sma200": 163.93,
+      "pct_over_sma200": 10.21,
+      "buy_signal_now": true
+    },
+    {
+      "rank": 15,
+      "ticker": "PGR",
+      "rsi2": 8.79,
+      "close": 226.57,
+      "sma200": 212.0,
+      "pct_over_sma200": 6.87,
+      "buy_signal_now": true
+    },
+    {
+      "rank": 16,
+      "ticker": "BAX",
+      "rsi2": 8.83,
+      "close": 25.82,
+      "sma200": 21.92,
+      "pct_over_sma200": 17.79,
+      "buy_signal_now": true
+    },
+    {
+      "rank": 17,
+      "ticker": "STE",
+      "rsi2": 9.06,
+      "close": 255.17,
+      "sma200": 223.19,
+      "pct_over_sma200": 14.33,
+      "buy_signal_now": true
+    },
+    {
+      "rank": 18,
+      "ticker": "RMD",
+      "rsi2": 9.13,
+      "close": 235.12,
+      "sma200": 221.56,
+      "pct_over_sma200": 6.12,
+      "buy_signal_now": true
+    },
+    {
+      "rank": 19,
+      "ticker": "ED",
+      "rsi2": 9.2,
+      "close": 117.95,
+      "sma200": 108.75,
+      "pct_over_sma200": 8.46,
+      "buy_signal_now": true
+    },
+    {
+      "rank": 20,
+      "ticker": "AZO",
+      "rsi2": 9.26,
+      "close": 3220.99,
+      "sma200": 3218.35,
+      "pct_over_sma200": 0.08,
+      "buy_signal_now": true
+    }
+  ]
+}
