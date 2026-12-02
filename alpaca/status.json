@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-02T12:01:16+00:00",
+  "updated_at": "2026-12-02T14:32:28+00:00",
   "ok": true,
   "broker": "alpaca",
   "mode": "PAPER",
   "ai_mode": "shadow",
   "halted": false,
-  "last_event": "scan",
+  "last_event": "køb",
   "account": {
-    "equity": 98552.28,
+    "equity": 99137.61,
     "cash": 6742.05,
-    "day_pl": 321.13,
-    "day_pl_pct": 0.33
+    "day_pl": 906.46,
+    "day_pl_pct": 0.92
   },
   "max_positions": 20,
   "positions": [
@@ -23,8 +23,8 @@
       "days": 13,
       "ai_decision": "APPROVE",
       "protected": true,
-      "price": 104.86,
-      "upl_pct": -2.85
+      "price": 105.72,
+      "upl_pct": -2.06
     },
     {
       "ticker": "ACN",
@@ -35,8 +35,8 @@
       "days": 8,
       "ai_decision": "APPROVE",
       "protected": true,
-      "price": 227.72,
-      "upl_pct": 2.2
+      "price": 231.47,
+      "upl_pct": 3.89
     },
     {
       "ticker": "AMCR",
@@ -47,8 +47,8 @@
       "days": 13,
       "ai_decision": "APPROVE",
       "protected": true,
-      "price": 44.92,
-      "upl_pct": 1.63
+      "price": 44.98,
+      "upl_pct": 1.75
     },
     {
       "ticker": "AMGN",
@@ -59,8 +59,8 @@
       "days": 9,
       "ai_decision": "APPROVE",
       "protected": true,
-      "price": 466.51,
-      "upl_pct": 5.07
+      "price": 478.95,
+      "upl_pct": 7.88
     },
     {
       "ticker": "CTSH",
@@ -71,8 +71,8 @@
       "days": 9,
       "ai_decision": "APPROVE",
       "protected": true,
-      "price": 62.7,
-      "upl_pct": 7.4
+      "price": 63.47,
+      "upl_pct": 8.72
     },
     {
       "ticker": "CVX",
@@ -83,8 +83,8 @@
       "days": 17,
       "ai_decision": "OFF",
       "protected": true,
-      "price": 213.59,
-      "upl_pct": 1.29
+      "price": 215.85,
+      "upl_pct": 2.36
     },
     {
       "ticker": "D",
@@ -95,8 +95,8 @@
       "days": 13,
       "ai_decision": "VETO",
       "protected": true,
-      "price": 68.71,
-      "upl_pct": 1.93
+      "price": 69.38,
+      "upl_pct": 2.92
     },
     {
       "ticker": "DOC",
@@ -119,8 +119,8 @@
       "days": 10,
       "ai_decision": "APPROVE",
       "protected": true,
-      "price": 109.01,
-      "upl_pct": 0.91
+      "price": 109.48,
+      "upl_pct": 1.35
     },
     {
       "ticker": "GPN",
@@ -131,8 +131,8 @@
       "days": 13,
       "ai_decision": "VETO",
       "protected": true,
-      "price": 93.52,
-      "upl_pct": 4.91
+      "price": 96.13,
+      "upl_pct": 7.84
     },
     {
       "ticker": "IFF",
@@ -155,8 +155,8 @@
       "days": 11,
       "ai_decision": "APPROVE",
       "protected": true,
-      "price": 208.48,
-      "upl_pct": 3.49
+      "price": 210.41,
+      "upl_pct": 4.45
     },
     {
       "ticker": "IQV",
@@ -167,8 +167,8 @@
       "days": 12,
       "ai_decision": "APPROVE",
       "protected": true,
-      "price": 252.46,
-      "upl_pct": -4.64
+      "price": 257.9,
+      "upl_pct": -2.59
     },
     {
       "ticker": "OTIS",
@@ -179,8 +179,8 @@
       "days": 13,
       "ai_decision": "APPROVE",
       "protected": true,
-      "price": 78.39,
-      "upl_pct": 0.91
+      "price": 79.03,
+      "upl_pct": 1.74
     },
     {
       "ticker": "PKG",
@@ -203,8 +203,8 @@
       "days": 6,
       "ai_decision": "APPROVE",
       "protected": true,
-      "price": 179.79,
-      "upl_pct": -1.18
+      "price": 181.34,
+      "upl_pct": -0.33
     },
     {
       "ticker": "PSA",
@@ -215,8 +215,8 @@
       "days": 13,
       "ai_decision": "APPROVE",
       "protected": true,
-      "price": 328.52,
-      "upl_pct": -1.87
+      "price": 328.94,
+      "upl_pct": -1.75
     },
     {
       "ticker": "VEEV",
@@ -227,8 +227,8 @@
       "days": 8,
       "ai_decision": "APPROVE",
       "protected": true,
-      "price": 265.7,
-      "upl_pct": 0.86
+      "price": 269.7,
+      "upl_pct": 2.38
     },
     {
       "ticker": "VRTX",
@@ -239,8 +239,8 @@
       "days": 12,
       "ai_decision": "APPROVE",
       "protected": true,
-      "price": 519.5,
-      "upl_pct": -4.91
+      "price": 526.45,
+      "upl_pct": -3.64
     },
     {
       "ticker": "ZBH",
@@ -251,8 +251,8 @@
       "days": 12,
       "ai_decision": "APPROVE",
       "protected": true,
-      "price": 105.39,
-      "upl_pct": 3.49
+      "price": 105.76,
+      "upl_pct": 3.85
     }
   ],
   "rules": {
