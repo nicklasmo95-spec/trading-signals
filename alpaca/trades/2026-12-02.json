@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T20:50:58+00:00",
+  "trades": [
+    {
+      "ts": "2026-12-02T20:50:49",
+      "symbol": "AMGN",
+      "side": "sell",
+      "qty": 10.8938,
+      "price": 483.3149,
+      "notional": 5265.1573,
+      "reason": "kurs 483.21 > SMA5 471.94",
+      "entry_date": "2026-11-19",
+      "entry_price": 443.9902,
+      "pnl_usd": 428.4,
+      "ret_pct": 8.857,
+      "days_held": 9.0,
+      "ai_decision": "APPROVE",
+      "order_id": "b68f4208-492a-4ee0-8266-9dbcd2089e36"
+    },
+    {
+      "ts": "2026-12-02T20:50:52",
+      "symbol": "VEEV",
+      "side": "sell",
+      "qty": 10.0,
+      "price": 272.16,
+      "notional": 2721.6,
+      "reason": "kurs 272.06 > SMA5 269.22",
+      "entry_date": "2026-11-20",
+      "entry_price": 263.43,
+      "pnl_usd": 87.3,
+      "ret_pct": 3.314,
+      "days_held": 8.0,
+      "ai_decision": "APPROVE",
+      "order_id": "7d67a1c4-0980-4fc4-8016-eb4b56784abe"
+    },
+    {
+      "ts": "2026-12-02T20:50:56",
+      "symbol": "PM",
+      "side": "sell",
+      "qty": 26.5629,
+      "price": 185.5,
+      "notional": 4927.4145,
+      "reason": "kurs 185.54 > SMA5 184.07",
+      "entry_date": "2026-11-24",
+      "entry_price": 181.9347,
+      "pnl_usd": 94.7,
+      "ret_pct": 1.96,
+      "days_held": 6.0,
+      "ai_decision": "APPROVE",
+      "order_id": "c4bfc2d5-c07e-489b-926d-44da211f8050"
+    }
+  ]
+}
