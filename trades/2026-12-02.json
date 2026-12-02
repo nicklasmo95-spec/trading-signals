@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T21:05:02+00:00",
+  "trades": [
+    {
+      "time": "2026-12-02T14:30:45.125558",
+      "type": "BUY",
+      "ticker": "CAH",
+      "price": 265.37,
+      "amount": 157.0
+    },
+    {
+      "time": "2026-12-02T14:30:48.321418",
+      "type": "BUY",
+      "ticker": "MSFT",
+      "price": 475.69,
+      "amount": 88.0
+    },
+    {
+      "time": "2026-12-02T14:30:51.891366",
+      "type": "BUY",
+      "ticker": "BAX",
+      "price": 25.8,
+      "amount": 1623.0
+    },
+    {
+      "time": "2026-12-02T14:30:54.979760",
+      "type": "BUY",
+      "ticker": "STE",
+      "price": 255.34,
+      "amount": 164.0
+    },
+    {
+      "time": "2026-12-02T14:45:37.752222",
+      "type": "SELL",
+      "ticker": "HRL",
+      "price": 22.59,
+      "amount": 1837.0
+    },
+    {
+      "time": "2026-12-02T14:45:41.460900",
+      "type": "SELL",
+      "ticker": "VEEV",
+      "price": 269.71,
+      "amount": 158.0
+    },
+    {
+      "time": "2026-12-02T14:46:50.678030",
+      "type": "SELL",
+      "ticker": "TSN",
+      "price": 62.37,
+      "amount": 666.0
+    },
+    {
+      "time": "2026-12-02T15:04:53.366858",
+      "type": "SELL",
+      "ticker": "KDP",
+      "price": 35.01,
+      "amount": 1034.0
+    },
+    {
+      "time": "2026-12-02T15:04:57.144110",
+      "type": "SELL",
+      "ticker": "FE",
+      "price": 47.2,
+      "amount": 889.0
+    },
+    {
+      "time": "2026-12-02T15:05:00.865655",
+      "type": "SELL",
+      "ticker": "STE",
+      "price": 258.66,
+      "amount": 164.0
+    },
+    {
+      "time": "2026-12-02T15:06:13.345713",
+      "type": "BUY",
+      "ticker": "HRL",
+      "price": 22.33,
+      "amount": 1878.0
+    },
+    {
+      "time": "2026-12-02T15:08:29.617505",
+      "type": "BUY",
+      "ticker": "BR",
+      "price": 181.51,
+      "amount": 230.0
+    },
+    {
+      "time": "2026-12-02T15:15:06.959050",
+      "type": "SELL",
+      "ticker": "MDT",
+      "price": 94.72,
+      "amount": 438.0
+    },
+    {
+      "time": "2026-12-02T15:34:06.873934",
+      "type": "BUY",
+      "ticker": "RMD",
+      "price": 235.81,
+      "amount": 177.0
+    }
+  ]
+}
