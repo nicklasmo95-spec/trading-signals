@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T21:05:23+00:00",
+  "trades": [
+    {
+      "time": "2026-12-03T14:30:43.102096",
+      "type": "SELL",
+      "ticker": "HIG",
+      "price": 136.65,
+      "amount": 306.0
+    },
+    {
+      "time": "2026-12-03T14:30:47.430331",
+      "type": "SELL",
+      "ticker": "HRL",
+      "price": 22.08,
+      "amount": 1655.0
+    },
+    {
+      "time": "2026-12-03T14:30:52.540259",
+      "type": "BUY",
+      "ticker": "DG",
+      "price": 133.48,
+      "amount": 311.0
+    },
+    {
+      "time": "2026-12-03T14:30:55.501097",
+      "type": "BUY",
+      "ticker": "INCY",
+      "price": 116.44,
+      "amount": 356.0
+    },
+    {
+      "time": "2026-12-03T14:31:00.771037",
+      "type": "BUY",
+      "ticker": "TSCO",
+      "price": 37.74,
+      "amount": 1100.0
+    },
+    {
+      "time": "2026-12-03T14:31:03.802230",
+      "type": "BUY",
+      "ticker": "AIZ",
+      "price": 315.91,
+      "amount": 131.0
+    },
+    {
+      "time": "2026-12-03T14:31:06.784133",
+      "type": "BUY",
+      "ticker": "WMT",
+      "price": 126.64,
+      "amount": 327.0
+    },
+    {
+      "time": "2026-12-03T14:31:09.947504",
+      "type": "BUY",
+      "ticker": "UHS",
+      "price": 174.7,
+      "amount": 237.0
+    },
+    {
+      "time": "2026-12-03T14:31:12.849698",
+      "type": "BUY",
+      "ticker": "SWKS",
+      "price": 77.31,
+      "amount": 536.0
+    },
+    {
+      "time": "2026-12-03T14:31:15.836962",
+      "type": "BUY",
+      "ticker": "HSIC",
+      "price": 83.96,
+      "amount": 493.0
+    },
+    {
+      "time": "2026-12-03T15:17:01.848880",
+      "type": "SELL",
+      "ticker": "EBAY",
+      "price": 105.25,
+      "amount": 323.0
+    },
+    {
+      "time": "2026-12-03T15:17:10.814896",
+      "type": "BUY",
+      "ticker": "HCA",
+      "price": 457.48,
+      "amount": 90.0
+    },
+    {
+      "time": "2026-12-03T15:22:41.548431",
+      "type": "SELL",
+      "ticker": "KR",
+      "price": 67.9,
+      "amount": 622.0
+    },
+    {
+      "time": "2026-12-03T15:22:50.045369",
+      "type": "BUY",
+      "ticker": "SOLV",
+      "price": 84.69,
+      "amount": 490.0
+    }
+  ]
+}
