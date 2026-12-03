@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T11:01:37+00:00",
+  "rule": "RSI-2 < 10 og kurs > SMA200 udloeser koeb; listen er de 20 laveste RSI-2 over SMA200",
+  "candidates": [
+    {
+      "rank": 1,
+      "ticker": "DG",
+      "rsi2": 6.94,
+      "close": 133.32,
+      "sma200": 123.61,
+      "pct_over_sma200": 7.85,
+      "buy_signal_now": true
+    },
+    {
+      "rank": 2,
+      "ticker": "INCY",
+      "rsi2": 7.59,
+      "close": 116.41,
+      "sma200": 109.92,
+      "pct_over_sma200": 5.91,
+      "buy_signal_now": true
+    },
+    {
+      "rank": 3,
+      "ticker": "HCA",
+      "rsi2": 7.88,
+      "close": 456.92,
+      "sma200": 442.58,
+      "pct_over_sma200": 3.24,
+      "buy_signal_now": true
+    },
+    {
+      "rank": 4,
+      "ticker": "TSCO",
+      "rsi2": 7.93,
+      "close": 37.73,
+      "sma200": 35.85,
+      "pct_over_sma200": 5.26,
+      "buy_signal_now": true
+    },
+    {
+      "rank": 5,
+      "ticker": "BAX",
+      "rsi2": 8.52,
+      "close": 25.8,
+      "sma200": 21.95,
+      "pct_over_sma200": 17.56,
+      "buy_signal_now": true
+    },
+    {
+      "rank": 6,
+      "ticker": "AIZ",
+      "rsi2": 8.54,
+      "close": 315.77,
+      "sma200": 262.84,
+      "pct_over_sma200": 20.14,
+      "buy_signal_now": true
+    },
+    {
+      "rank": 7,
+      "ticker": "WMT",
+      "rsi2": 8.79,
+      "close": 126.64,
+      "sma200": 118.71,
+      "pct_over_sma200": 6.68,
+      "buy_signal_now": true
+    },
+    {
+      "rank": 8,
+      "ticker": "UHS",
+      "rsi2": 9.19,
+      "close": 174.65,
+      "sma200": 174.06,
+      "pct_over_sma200": 0.34,
+      "buy_signal_now": true
+    },
+    {
+      "rank": 9,
+      "ticker": "SWKS",
+      "rsi2": 9.4,
+      "close": 77.3,
+      "sma200": 70.09,
+      "pct_over_sma200": 10.28,
+      "buy_signal_now": true
+    },
+    {
+      "rank": 10,
+      "ticker": "SOLV",
+      "rsi2": 10.2,
+      "close": 84.76,
+      "sma200": 79.39,
+      "pct_over_sma200": 6.77,
+      "buy_signal_now": false
+    },
+    {
+      "rank": 11,
+      "ticker": "EBAY",
+      "rsi2": 10.98,
+      "close": 109.05,
+      "sma200": 106.78,
+      "pct_over_sma200": 2.12,
+      "buy_signal_now": false
+    },
+    {
+      "rank": 12,
+      "ticker": "HSIC",
+      "rsi2": 11.14,
+      "close": 83.94,
+      "sma200": 81.99,
+      "pct_over_sma200": 2.38,
+      "buy_signal_now": false
+    },
+    {
+      "rank": 13,
+      "ticker": "DHI",
+      "rsi2": 12.57,
+      "close": 147.73,
+      "sma200": 146.0,
+      "pct_over_sma200": 1.18,
+      "buy_signal_now": false
+    },
+    {
+      "rank": 14,
+      "ticker": "ESS",
+      "rsi2": 13.13,
+      "close": 272.76,
+      "sma200": 268.48,
+      "pct_over_sma200": 1.59,
+      "buy_signal_now": false
+    },
+    {
+      "rank": 15,
+      "ticker": "PHM",
+      "rsi2": 13.65,
+      "close": 126.98,
+      "sma200": 123.47,
+      "pct_over_sma200": 2.84,
+      "buy_signal_now": false
+    },
+    {
+      "rank": 16,
+      "ticker": "WST",
+      "rsi2": 13.96,
+      "close": 364.53,
+      "sma200": 329.86,
+      "pct_over_sma200": 10.51,
+      "buy_signal_now": false
+    },
+    {
+      "rank": 17,
+      "ticker": "CTAS",
+      "rsi2": 15.22,
+      "close": 223.65,
+      "sma200": 192.79,
+      "pct_over_sma200": 16.01,
+      "buy_signal_now": false
+    },
+    {
+      "rank": 18,
+      "ticker": "AOS",
+      "rsi2": 15.88,
+      "close": 65.03,
+      "sma200": 61.66,
+      "pct_over_sma200": 5.46,
+      "buy_signal_now": false
+    },
+    {
+      "rank": 19,
+      "ticker": "PKG",
+      "rsi2": 15.98,
+      "close": 243.09,
+      "sma200": 229.79,
+      "pct_over_sma200": 5.79,
+      "buy_signal_now": false
+    },
+    {
+      "rank": 20,
+      "ticker": "SPG",
+      "rsi2": 16.94,
+      "close": 230.68,
+      "sma200": 207.73,
+      "pct_over_sma200": 11.05,
+      "buy_signal_now": false
+    }
+  ]
+}
