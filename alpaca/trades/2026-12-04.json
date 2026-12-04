@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T20:50:25+00:00",
+  "trades": [
+    {
+      "ts": "2026-12-04T14:33:26",
+      "symbol": "CTAS",
+      "side": "buy",
+      "qty": 22.627,
+      "price": 222.55,
+      "notional": 5035.63,
+      "reason": "RSI2 2.8",
+      "entry_date": "2026-12-04",
+      "entry_price": 222.55,
+      "pnl_usd": null,
+      "ret_pct": null,
+      "days_held": null,
+      "ai_decision": "VETO",
+      "order_id": "2dce858d-efbc-42df-a3d2-e13bdf719ef1"
+    },
+    {
+      "ts": "2026-12-04T14:34:02",
+      "symbol": "EBAY",
+      "side": "buy",
+      "qty": 46.2451,
+      "price": 108.89,
+      "notional": 5035.63,
+      "reason": "RSI2 3.9",
+      "entry_date": "2026-12-04",
+      "entry_price": 108.89,
+      "pnl_usd": null,
+      "ret_pct": null,
+      "days_held": null,
+      "ai_decision": "APPROVE",
+      "order_id": "9f58c76e-c080-4117-8715-c8dd9e1f1d76"
+    },
+    {
+      "ts": "2026-12-04T14:35:06",
+      "symbol": "AIZ",
+      "side": "buy",
+      "qty": 15.8629,
+      "price": 317.4463,
+      "notional": 5035.63,
+      "reason": "RSI2 4.4",
+      "entry_date": "2026-12-04",
+      "entry_price": 317.4463,
+      "pnl_usd": null,
+      "ret_pct": null,
+      "days_held": null,
+      "ai_decision": "APPROVE",
+      "order_id": "bb94cc69-8cff-40b3-be0c-6d0d77915e19"
+    }
+  ]
+}
