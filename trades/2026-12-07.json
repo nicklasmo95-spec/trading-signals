@@ -1,0 +1,300 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T21:05:53+00:00",
+  "trades": [
+    {
+      "time": "2026-12-07T14:30:40.887510",
+      "type": "BUY",
+      "ticker": "BLK",
+      "price": 1144.69,
+      "amount": 36.0
+    },
+    {
+      "time": "2026-12-07T14:30:45.512852",
+      "type": "BUY",
+      "ticker": "BEN",
+      "price": 34.15,
+      "amount": 1233.0
+    },
+    {
+      "time": "2026-12-07T14:30:49.075864",
+      "type": "BUY",
+      "ticker": "TSLA",
+      "price": 410.54,
+      "amount": 102.0
+    },
+    {
+      "time": "2026-12-07T14:31:54.704170",
+      "type": "SELL",
+      "ticker": "TSLA",
+      "price": 410.54,
+      "amount": 102.0
+    },
+    {
+      "time": "2026-12-07T14:32:01.068650",
+      "type": "BUY",
+      "ticker": "BNY",
+      "price": 146.15,
+      "amount": 288.0
+    },
+    {
+      "time": "2026-12-07T14:33:16.456006",
+      "type": "BUY",
+      "ticker": "TSLA",
+      "price": 410.54,
+      "amount": 102.0
+    },
+    {
+      "time": "2026-12-07T14:34:23.248244",
+      "type": "SELL",
+      "ticker": "TSLA",
+      "price": 410.54,
+      "amount": 102.0
+    },
+    {
+      "time": "2026-12-07T14:35:36.511580",
+      "type": "BUY",
+      "ticker": "TSLA",
+      "price": 410.54,
+      "amount": 102.0
+    },
+    {
+      "time": "2026-12-07T14:36:42.483931",
+      "type": "SELL",
+      "ticker": "TSLA",
+      "price": 410.54,
+      "amount": 102.0
+    },
+    {
+      "time": "2026-12-07T14:37:55.118126",
+      "type": "BUY",
+      "ticker": "TSLA",
+      "price": 410.54,
+      "amount": 102.0
+    },
+    {
+      "time": "2026-12-07T14:39:00.752303",
+      "type": "SELL",
+      "ticker": "TSLA",
+      "price": 410.54,
+      "amount": 102.0
+    },
+    {
+      "time": "2026-12-07T14:39:07.420866",
+      "type": "BUY",
+      "ticker": "STT",
+      "price": 163.19,
+      "amount": 257.0
+    },
+    {
+      "time": "2026-12-07T14:40:17.675340",
+      "type": "BUY",
+      "ticker": "TSLA",
+      "price": 410.54,
+      "amount": 102.0
+    },
+    {
+      "time": "2026-12-07T14:41:21.771828",
+      "type": "SELL",
+      "ticker": "TSCO",
+      "price": 37.39,
+      "amount": 973.0
+    },
+    {
+      "time": "2026-12-07T14:41:26.333927",
+      "type": "SELL",
+      "ticker": "TSLA",
+      "price": 410.54,
+      "amount": 102.0
+    },
+    {
+      "time": "2026-12-07T14:42:37.903101",
+      "type": "BUY",
+      "ticker": "TSCO",
+      "price": 37.39,
+      "amount": 1122.0
+    },
+    {
+      "time": "2026-12-07T14:42:41.931330",
+      "type": "BUY",
+      "ticker": "TSLA",
+      "price": 410.54,
+      "amount": 102.0
+    },
+    {
+      "time": "2026-12-07T14:43:47.947566",
+      "type": "SELL",
+      "ticker": "TSLA",
+      "price": 410.54,
+      "amount": 102.0
+    },
+    {
+      "time": "2026-12-07T14:43:50.658151",
+      "type": "SELL",
+      "ticker": "TSCO",
+      "price": 37.39,
+      "amount": 1122.0
+    },
+    {
+      "time": "2026-12-07T14:45:01.704498",
+      "type": "BUY",
+      "ticker": "TSCO",
+      "price": 37.39,
+      "amount": 1122.0
+    },
+    {
+      "time": "2026-12-07T14:45:05.913949",
+      "type": "BUY",
+      "ticker": "TSLA",
+      "price": 410.54,
+      "amount": 102.0
+    },
+    {
+      "time": "2026-12-07T14:46:11.270733",
+      "type": "SELL",
+      "ticker": "AFL",
+      "price": 125.23,
+      "amount": 340.0
+    },
+    {
+      "time": "2026-12-07T14:46:13.980382",
+      "type": "SELL",
+      "ticker": "AON",
+      "price": 338.46,
+      "amount": 125.0
+    },
+    {
+      "time": "2026-12-07T14:46:16.686922",
+      "type": "SELL",
+      "ticker": "MET",
+      "price": 100.53,
+      "amount": 422.0
+    },
+    {
+      "time": "2026-12-07T14:46:19.391042",
+      "type": "SELL",
+      "ticker": "ORLY",
+      "price": 92.1,
+      "amount": 461.0
+    },
+    {
+      "time": "2026-12-07T14:46:22.194609",
+      "type": "SELL",
+      "ticker": "EG",
+      "price": 426.88,
+      "amount": 100.0
+    },
+    {
+      "time": "2026-12-07T14:48:35.589102",
+      "type": "SELL",
+      "ticker": "AAPL",
+      "price": 349.4,
+      "amount": 120.0
+    },
+    {
+      "time": "2026-12-07T15:01:51.787738",
+      "type": "BUY",
+      "ticker": "BXP",
+      "price": 62.91,
+      "amount": 667.0
+    },
+    {
+      "time": "2026-12-07T15:05:13.840515",
+      "type": "BUY",
+      "ticker": "AMP",
+      "price": 499.56,
+      "amount": 84.0
+    },
+    {
+      "time": "2026-12-07T15:09:38.017104",
+      "type": "SELL",
+      "ticker": "AMP",
+      "price": 501.05,
+      "amount": 84.0
+    },
+    {
+      "time": "2026-12-07T15:10:48.619708",
+      "type": "BUY",
+      "ticker": "AMP",
+      "price": 502.19,
+      "amount": 83.0
+    },
+    {
+      "time": "2026-12-07T15:11:54.486155",
+      "type": "SELL",
+      "ticker": "AMP",
+      "price": 501.68,
+      "amount": 83.0
+    },
+    {
+      "time": "2026-12-07T15:15:18.316510",
+      "type": "BUY",
+      "ticker": "AMP",
+      "price": 499.73,
+      "amount": 83.0
+    },
+    {
+      "time": "2026-12-07T15:19:47.954896",
+      "type": "BUY",
+      "ticker": "RL",
+      "price": 398.41,
+      "amount": 105.0
+    },
+    {
+      "time": "2026-12-07T16:09:37.257860",
+      "type": "BUY",
+      "ticker": "NI",
+      "price": 44.83,
+      "amount": 934.0
+    },
+    {
+      "time": "2026-12-07T16:40:40.435907",
+      "type": "BUY",
+      "ticker": "MET",
+      "price": 99.8,
+      "amount": 419.0
+    },
+    {
+      "time": "2026-12-07T16:43:00.845669",
+      "type": "BUY",
+      "ticker": "AAPL",
+      "price": 347.12,
+      "amount": 120.0
+    },
+    {
+      "time": "2026-12-07T17:24:16.317269",
+      "type": "SELL",
+      "ticker": "BXP",
+      "price": 63.21,
+      "amount": 667.0
+    },
+    {
+      "time": "2026-12-07T17:36:31.059101",
+      "type": "BUY",
+      "ticker": "MSFT",
+      "price": 451.63,
+      "amount": 92.0
+    },
+    {
+      "time": "2026-12-07T18:23:01.885489",
+      "type": "SELL",
+      "ticker": "NI",
+      "price": 44.92,
+      "amount": 934.0
+    },
+    {
+      "time": "2026-12-07T18:58:27.838649",
+      "type": "SELL",
+      "ticker": "AAPL",
+      "price": 348.51,
+      "amount": 120.0
+    },
+    {
+      "time": "2026-12-07T19:16:13.375583",
+      "type": "BUY",
+      "ticker": "NI",
+      "price": 44.74,
+      "amount": 936.0
+    }
+  ]
+}
