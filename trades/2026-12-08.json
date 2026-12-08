@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T21:05:19+00:00",
+  "trades": [
+    {
+      "time": "2026-12-08T14:30:09.148536",
+      "type": "SELL",
+      "ticker": "FISV",
+      "price": 54.72,
+      "amount": 759.0
+    },
+    {
+      "time": "2026-12-08T14:30:18.052821",
+      "type": "BUY",
+      "ticker": "FERG",
+      "price": 253.49,
+      "amount": 165.0
+    },
+    {
+      "time": "2026-12-08T14:30:21.896336",
+      "type": "BUY",
+      "ticker": "RJF",
+      "price": 159.55,
+      "amount": 262.0
+    },
+    {
+      "time": "2026-12-08T14:30:25.507819",
+      "type": "BUY",
+      "ticker": "AEE",
+      "price": 113.3,
+      "amount": 369.0
+    },
+    {
+      "time": "2026-12-08T14:31:33.883963",
+      "type": "BUY",
+      "ticker": "DRI",
+      "price": 238.4,
+      "amount": 175.0
+    },
+    {
+      "time": "2026-12-08T14:33:54.363793",
+      "type": "BUY",
+      "ticker": "IVZ",
+      "price": 28.62,
+      "amount": 1462.0
+    },
+    {
+      "time": "2026-12-08T14:37:23.950731",
+      "type": "BUY",
+      "ticker": "PFG",
+      "price": 107.24,
+      "amount": 389.0
+    },
+    {
+      "time": "2026-12-08T14:40:49.680795",
+      "type": "BUY",
+      "ticker": "APH",
+      "price": 76.16,
+      "amount": 548.0
+    },
+    {
+      "time": "2026-12-08T14:41:59.985403",
+      "type": "BUY",
+      "ticker": "DAL",
+      "price": 80.6,
+      "amount": 517.0
+    },
+    {
+      "time": "2026-12-08T14:44:20.469499",
+      "type": "BUY",
+      "ticker": "FDX",
+      "price": 309.31,
+      "amount": 134.0
+    },
+    {
+      "time": "2026-12-08T14:45:25.293002",
+      "type": "SELL",
+      "ticker": "AMP",
+      "price": 498.06,
+      "amount": 83.0
+    },
+    {
+      "time": "2026-12-08T14:45:28.322680",
+      "type": "SELL",
+      "ticker": "MET",
+      "price": 99.59,
+      "amount": 419.0
+    },
+    {
+      "time": "2026-12-08T14:45:32.020357",
+      "type": "SELL",
+      "ticker": "RJF",
+      "price": 160.7,
+      "amount": 262.0
+    },
+    {
+      "time": "2026-12-08T14:45:35.773592",
+      "type": "SELL",
+      "ticker": "PFG",
+      "price": 109.05,
+      "amount": 389.0
+    },
+    {
+      "time": "2026-12-08T14:45:41.528704",
+      "type": "BUY",
+      "ticker": "ARES",
+      "price": 135.7,
+      "amount": 307.0
+    },
+    {
+      "time": "2026-12-08T14:46:46.620779",
+      "type": "SELL",
+      "ticker": "MSFT",
+      "price": 464.99,
+      "amount": 92.0
+    },
+    {
+      "time": "2026-12-08T14:46:53.195497",
+      "type": "BUY",
+      "ticker": "AMP",
+      "price": 498.06,
+      "amount": 83.0
+    },
+    {
+      "time": "2026-12-08T14:46:56.287464",
+      "type": "BUY",
+      "ticker": "MET",
+      "price": 99.33,
+      "amount": 419.0
+    },
+    {
+      "time": "2026-12-08T14:47:01.770908",
+      "type": "BUY",
+      "ticker": "RJF",
+      "price": 160.38,
+      "amount": 260.0
+    },
+    {
+      "time": "2026-12-08T14:48:10.151529",
+      "type": "SELL",
+      "ticker": "AMP",
+      "price": 498.06,
+      "amount": 83.0
+    },
+    {
+      "time": "2026-12-08T14:49:21.851053",
+      "type": "BUY",
+      "ticker": "AMP",
+      "price": 497.21,
+      "amount": 83.0
+    },
+    {
+      "time": "2026-12-08T14:50:33.545862",
+      "type": "SELL",
+      "ticker": "AMP",
+      "price": 497.2,
+      "amount": 83.0
+    },
+    {
+      "time": "2026-12-08T14:51:49.223237",
+      "type": "BUY",
+      "ticker": "AMP",
+      "price": 495.61,
+      "amount": 84.0
+    },
+    {
+      "time": "2026-12-08T14:51:54.465012",
+      "type": "BUY",
+      "ticker": "PFG",
+      "price": 107.64,
+      "amount": 387.0
+    },
+    {
+      "time": "2026-12-08T17:29:50.143210",
+      "type": "SELL",
+      "ticker": "STT",
+      "price": 163.75,
+      "amount": 257.0
+    },
+    {
+      "time": "2026-12-08T17:32:13.159059",
+      "type": "BUY",
+      "ticker": "APA",
+      "price": 44.17,
+      "amount": 945.0
+    },
+    {
+      "time": "2026-12-08T19:29:05.663489",
+      "type": "SELL",
+      "ticker": "FERG",
+      "price": 258.33,
+      "amount": 165.0
+    }
+  ]
+}
