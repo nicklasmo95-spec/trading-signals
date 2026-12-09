@@ -1,0 +1,209 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T21:05:37+00:00",
+  "trades": [
+    {
+      "time": "2026-12-09T14:30:49.519612",
+      "type": "SELL",
+      "ticker": "BNY",
+      "price": 147.09,
+      "amount": 288.0
+    },
+    {
+      "time": "2026-12-09T14:30:53.018486",
+      "type": "SELL",
+      "ticker": "NI",
+      "price": 44.7,
+      "amount": 936.0
+    },
+    {
+      "time": "2026-12-09T14:30:57.915642",
+      "type": "SELL",
+      "ticker": "MET",
+      "price": 99.57,
+      "amount": 419.0
+    },
+    {
+      "time": "2026-12-09T14:31:03.485932",
+      "type": "BUY",
+      "ticker": "MPC",
+      "price": 362.08,
+      "amount": 115.0
+    },
+    {
+      "time": "2026-12-09T14:31:06.504814",
+      "type": "BUY",
+      "ticker": "EVRG",
+      "price": 86.36,
+      "amount": 485.0
+    },
+    {
+      "time": "2026-12-09T14:31:09.482739",
+      "type": "BUY",
+      "ticker": "CSX",
+      "price": 50.78,
+      "amount": 825.0
+    },
+    {
+      "time": "2026-12-09T14:31:12.715671",
+      "type": "BUY",
+      "ticker": "LUV",
+      "price": 44.11,
+      "amount": 950.0
+    },
+    {
+      "time": "2026-12-09T14:32:17.942899",
+      "type": "SELL",
+      "ticker": "BNY",
+      "price": 147.09,
+      "amount": 288.0
+    },
+    {
+      "time": "2026-12-09T14:45:49.513582",
+      "type": "SELL",
+      "ticker": "ARES",
+      "price": 145.0,
+      "amount": 307.0
+    },
+    {
+      "time": "2026-12-09T14:45:52.579448",
+      "type": "SELL",
+      "ticker": "PFG",
+      "price": 110.02,
+      "amount": 387.0
+    },
+    {
+      "time": "2026-12-09T14:45:59.041611",
+      "type": "BUY",
+      "ticker": "XEL",
+      "price": 79.77,
+      "amount": 528.0
+    },
+    {
+      "time": "2026-12-09T14:46:02.204804",
+      "type": "BUY",
+      "ticker": "SBUX",
+      "price": 108.72,
+      "amount": 387.0
+    },
+    {
+      "time": "2026-12-09T14:49:21.954651",
+      "type": "SELL",
+      "ticker": "AMP",
+      "price": 498.88,
+      "amount": 84.0
+    },
+    {
+      "time": "2026-12-09T14:49:28.434733",
+      "type": "BUY",
+      "ticker": "JKHY",
+      "price": 163.01,
+      "amount": 258.0
+    },
+    {
+      "time": "2026-12-09T14:52:48.810066",
+      "type": "SELL",
+      "ticker": "APA",
+      "price": 45.09,
+      "amount": 945.0
+    },
+    {
+      "time": "2026-12-09T14:55:06.708601",
+      "type": "SELL",
+      "ticker": "BEN",
+      "price": 34.15,
+      "amount": 1233.0
+    },
+    {
+      "time": "2026-12-09T14:57:34.111757",
+      "type": "BUY",
+      "ticker": "D",
+      "price": 67.69,
+      "amount": 622.0
+    },
+    {
+      "time": "2026-12-09T14:57:37.874775",
+      "type": "BUY",
+      "ticker": "LNT",
+      "price": 72.37,
+      "amount": 582.0
+    },
+    {
+      "time": "2026-12-09T14:58:41.413575",
+      "type": "SELL",
+      "ticker": "BLK",
+      "price": 1144.37,
+      "amount": 36.0
+    },
+    {
+      "time": "2026-12-09T14:58:45.272764",
+      "type": "SELL",
+      "ticker": "IVZ",
+      "price": 29.04,
+      "amount": 1462.0
+    },
+    {
+      "time": "2026-12-09T14:58:48.691632",
+      "type": "SELL",
+      "ticker": "RJF",
+      "price": 161.11,
+      "amount": 260.0
+    },
+    {
+      "time": "2026-12-09T15:02:24.432577",
+      "type": "BUY",
+      "ticker": "PNW",
+      "price": 101.98,
+      "amount": 412.0
+    },
+    {
+      "time": "2026-12-09T15:22:58.784524",
+      "type": "BUY",
+      "ticker": "UNP",
+      "price": 295.11,
+      "amount": 142.0
+    },
+    {
+      "time": "2026-12-09T15:25:18.217636",
+      "type": "BUY",
+      "ticker": "ALLE",
+      "price": 188.93,
+      "amount": 222.0
+    },
+    {
+      "time": "2026-12-09T15:36:31.001208",
+      "type": "SELL",
+      "ticker": "DAL",
+      "price": 81.9,
+      "amount": 517.0
+    },
+    {
+      "time": "2026-12-09T16:06:26.104848",
+      "type": "BUY",
+      "ticker": "SWK",
+      "price": 107.52,
+      "amount": 389.0
+    },
+    {
+      "time": "2026-12-09T18:28:11.189455",
+      "type": "SELL",
+      "ticker": "LUV",
+      "price": 42.21,
+      "amount": 837.0
+    },
+    {
+      "time": "2026-12-09T19:09:31.122327",
+      "type": "BUY",
+      "ticker": "FTV",
+      "price": 66.75,
+      "amount": 626.0
+    },
+    {
+      "time": "2026-12-09T20:52:35.709231",
+      "type": "SELL",
+      "ticker": "TSLA",
+      "price": 348.25,
+      "amount": 102.0
+    }
+  ]
+}
