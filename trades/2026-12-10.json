@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T21:05:59+00:00",
+  "trades": [
+    {
+      "time": "2026-12-10T14:30:34.379701",
+      "type": "SELL",
+      "ticker": "APH",
+      "price": 77.31,
+      "amount": 548.0
+    },
+    {
+      "time": "2026-12-10T14:30:42.888738",
+      "type": "BUY",
+      "ticker": "GPN",
+      "price": 92.45,
+      "amount": 452.0
+    },
+    {
+      "time": "2026-12-10T14:30:45.805867",
+      "type": "BUY",
+      "ticker": "EXC",
+      "price": 45.17,
+      "amount": 925.0
+    },
+    {
+      "time": "2026-12-10T14:31:49.450514",
+      "type": "SELL",
+      "ticker": "RL",
+      "price": 392.0,
+      "amount": 105.0
+    },
+    {
+      "time": "2026-12-10T14:31:58.427214",
+      "type": "BUY",
+      "ticker": "GEHC",
+      "price": 80.53,
+      "amount": 518.0
+    },
+    {
+      "time": "2026-12-10T15:37:14.352389",
+      "type": "SELL",
+      "ticker": "CSX",
+      "price": 48.57,
+      "amount": 727.0
+    },
+    {
+      "time": "2026-12-10T15:37:22.590525",
+      "type": "BUY",
+      "ticker": "SO",
+      "price": 93.87,
+      "amount": 442.0
+    },
+    {
+      "time": "2026-12-10T15:39:37.079007",
+      "type": "SELL",
+      "ticker": "GPN",
+      "price": 87.04,
+      "amount": 398.0
+    },
+    {
+      "time": "2026-12-10T15:39:42.231019",
+      "type": "BUY",
+      "ticker": "APD",
+      "price": 301.4,
+      "amount": 137.0
+    },
+    {
+      "time": "2026-12-10T16:40:44.847374",
+      "type": "SELL",
+      "ticker": "SWK",
+      "price": 102.74,
+      "amount": 343.0
+    },
+    {
+      "time": "2026-12-10T16:40:50.763954",
+      "type": "BUY",
+      "ticker": "SYY",
+      "price": 79.3,
+      "amount": 522.0
+    },
+    {
+      "time": "2026-12-10T18:19:52.924434",
+      "type": "SELL",
+      "ticker": "SBUX",
+      "price": 104.17,
+      "amount": 342.0
+    },
+    {
+      "time": "2026-12-10T18:20:00.569528",
+      "type": "BUY",
+      "ticker": "KDP",
+      "price": 32.87,
+      "amount": 1259.0
+    }
+  ]
+}
