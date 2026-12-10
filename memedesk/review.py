@@ -11,7 +11,7 @@ import json
 import sys
 from datetime import datetime, timezone
 
-BASELINE = "2026-12-10T12:00:00Z"      # round 2: liq>=60k, mcap>=500k, new Analyst (13:00 Copenhagen)
+BASELINE = "2026-12-10T11:00:00Z"      # round 2: liq>=60k, mcap>=500k, new Analyst (first run 12:02 Copenhagen)
 # round 1 (2026-11-26T10:02Z → 12-10): 42 trades, PF 0.41, 4 rugs = -$22.10 of -$23.85
 LOW_TRADES_CHECK = "2026-12-14T10:00:00Z"
 LOW_TRADES_MIN = 5
