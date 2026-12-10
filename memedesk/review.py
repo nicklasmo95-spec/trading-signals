@@ -15,7 +15,7 @@ BASELINE = "2026-12-10T11:00:00Z"      # round 2: liq>=60k, mcap>=500k, new Anal
 # round 1 (2026-11-26T10:02Z → 12-10): 42 trades, PF 0.41, 4 rugs = -$22.10 of -$23.85
 LOW_TRADES_CHECK = "2026-12-14T10:00:00Z"
 LOW_TRADES_MIN = 5
-EQUITY_ALERT = 100.0                   # round 2 floor (round 1 ended at $110.61)
+EQUITY_ALERT = 110.0                   # round 2 restarts at $150; stop and review below $110
 REVIEW_AT = 40
 
 
