@@ -328,7 +328,7 @@ function agentInfo(k, s){
   }
   if (k==="filter"){
     const kr=s.kills_by_rule||{}, lab=s.rule_labels||{}, mx=Math.max(1,...Object.values(kr));
-    const th={liq_vol:`liq ≥ $${k_(fl.min_liq)}, 1h vol ≥ $${k_(fl.min_vol_1h)}`,mint_freeze:"both authorities revoked",lp:`≥ ${fl.min_lp_locked_pct}% burned/locked`,top10:`≤ ${fl.max_top10_pct}%`,dev:`dev ≤ ${fl.max_dev_pct}%, no past rugs`,bundled:`≤ ${fl.max_bundled_pct}%`,pumped:`≤ +${fl.max_pump_1h_pct}% in 1h`,age_mcap:`${fl.min_age_min}m–${fl.max_age_h}h, $${k_(fl.min_mcap)}–$${k_(fl.max_mcap)}`};
+    const th={liq_vol:`liq ≥ $${k_(fl.min_liq)}, 1h vol ≥ $${k_(fl.min_vol_1h)}`,mint_freeze:"both authorities revoked",lp:`≥ ${fl.min_lp_locked_pct}% burned/locked`,top10:`≤ ${fl.max_top10_pct}%`,dev:`dev ≤ ${fl.max_dev_pct}%, no past rugs`,bundled:`≤ ${fl.max_bundled_pct}%`,pumped:`≤ +${fl.max_pump_1h_pct}% in 1h, ≤ +${fl.max_pump_5m_pct??'–'}% in 5m`,age_mcap:`${fl.min_age_min}m–${fl.max_age_h}h, $${k_(fl.min_mcap)}–$${k_(fl.max_mcap)}`};
     return {role:"Kills every coin that fails one of 8 hard rules. One failed rule is enough.",
       does:["Checks cheap rules first (age, market cap, liquidity, volume, pump), so RugCheck is only called for coins that could pass.","Reads RugCheck for mint/freeze authority, LP lock, top 10 holders, dev holdings and bundled launches.","Rug kills are permanent. Coins that were only too young or too small are re-checked after 60 minutes."],
       tiles:[tile(k_(ct.killed),"killed"),tile(ct.scanned? (ct.killed/ct.scanned*100).toFixed(1)+"%":"—","kill rate"),tile(ct.scored||0,"passed to Analyst")],

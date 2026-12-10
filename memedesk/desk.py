@@ -104,6 +104,10 @@ def save_state(st: dict) -> None:
     st["seen"] = dict(list(sticky.items())[-400:] + soft[-(1200 - min(len(sticky), 400)):])
     st["log"] = st["log"][-120:]
     st["equity_curve"] = st["equity_curve"][-600:]
+    # closed trades: last 40 keep everything; older ones keep only what review.py needs; cap 300
+    slim = ("sym", "opened", "closed", "cost", "pnl", "pnl_pct", "why", "score", "parts", "age_h", "mcap0",
+            "chg1h0", "vol1h0", "liq0", "mid0", "peak", "partial", "realized")
+    st["closed"] = [{k: t.get(k) for k in slim} for t in st["closed"][-300:-40]] + st["closed"][-40:]
     STATE_FILE.write_text(json.dumps(st, separators=(",", ":")))
     snap = snapshot(st)
     snap["engine"] = st   # full state travels with the dashboard doc; the next session imports it
@@ -125,14 +129,15 @@ def import_state(path: str) -> bool:
 
 
 AGENTS = ["scout", "filter", "analyst", "executor", "risk", "logger"]
+_F = CONFIG["filter"]
 RULE_LABELS = {
-    "liq_vol": "Liq <$40k · 1h vol <$50k",
+    "liq_vol": f"Liq <${_F['min_liq']/1e3:.0f}k · 1h vol <${_F['min_vol_1h']/1e3:.0f}k",
     "mint_freeze": "Mint/freeze not revoked",
     "lp": "LP not burned/locked",
-    "top10": "Top 10 holders >25%",
-    "dev": "Dev >3% · past rugs",
-    "bundled": "Bundled launch >10%",
-    "pumped": "Already +80% in 1h",
+    "top10": f"Top 10 holders >{_F['max_top10_pct']}%",
+    "dev": f"Dev >{_F['max_dev_pct']}% · past rugs",
+    "bundled": f"Bundled launch >{_F['max_bundled_pct']}%",
+    "pumped": f"Already +{_F['max_pump_1h_pct']}% in 1h or +{_F.get('max_pump_5m_pct', 999)}% in 5m",
     "age_mcap": "Outside age/mcap window",
 }
 
@@ -377,6 +382,8 @@ def filt(st, mkt, pairs: dict[str, dict]) -> list[dict]:
             rule, reason = "liq_vol", f"liq ${liq/1e3:.0f}k" if liq < r["min_liq"] else f"1h vol ${vol1h/1e3:.0f}k"
         elif chg1h > r["max_pump_1h_pct"]:
             rule, reason = "pumped", f"+{chg1h:.0f}% in 1h"
+        elif f((p.get("priceChange") or {}).get("m5")) > r.get("max_pump_5m_pct", 999):
+            rule, reason = "pumped", f"spike +{f((p.get('priceChange') or {}).get('m5')):.0f}% in 5m"
         else:
             rm = rug_metrics(mkt.rug_report(mint))
             cand["rug"] = rm
@@ -419,9 +426,9 @@ def analyst(st, mkt, cands: list[dict]) -> list[dict]:
         m5 = f((p.get("priceChange") or {}).get("m5"))
 
         s = {
-            "momentum": clamp((c["chg1h"] / 40) * 0.7 + (m5 / 10) * 0.3),
+            "momentum": momentum_score(c["chg1h"], m5),
             "unique_buyers": clamp(uniq / 500),
-            "buy_sell": clamp(((buys / max(sells, 1)) - 1) / 1.5),
+            "buy_sell": buy_sell_score(buys / max(sells, 1)),
             "holder_growth": clamp(holders_now / max(c["age_h"], 0.5) / 150),
             "liq_mcap": clamp((c["liq"] / max(c["mcap"], 1)) / 0.15),
             "smart_wallets": clamp(f(be.get("smartMoneyCount"), 0) / 5) if be else None,
@@ -551,6 +558,36 @@ def clamp(x: float) -> float:
     return max(0.0, min(1.0, x))
 
 
+def buy_sell_score(ratio: float) -> float:
+    """Peaks in the sweet spot (default 1.3-2.0 buys per sell). One-sided flow above it looks like
+    bots/insiders pumping (42-trade review: buy_sell=100 won 36% vs 55%), so it fades toward 0.2."""
+    a = CONFIG["analyst"]
+    lo, hi = a.get("buy_sell_sweet", [1.3, 2.0])
+    top = a.get("buy_sell_max", 3.5)
+    if ratio <= 1.0:
+        return 0.0
+    if ratio < lo:
+        return clamp((ratio - 1.0) / (lo - 1.0))
+    if ratio <= hi:
+        return 1.0
+    return max(0.2, 1.0 - 0.8 * (ratio - hi) / max(top - hi, 0.01))
+
+
+def momentum_score(chg1h: float, m5: float) -> float:
+    """Rewards a steady climb (+15-50% in 1h, calm last 5m) instead of the top of a spike
+    (42-trade review: score 90+ = 0 wins in 8, momentum maxed on most of them)."""
+    if chg1h <= 0:
+        base = 0.0
+    elif chg1h < 15:
+        base = chg1h / 15
+    elif chg1h <= 50:
+        base = 1.0
+    else:
+        base = max(0.3, 1.0 - 0.7 * (chg1h - 50) / 30)
+    calm = 1.0 if -5 <= m5 <= 8 else 0.6          # still moving hard in the last 5m = chasing
+    return clamp(base * calm)
+
+
 # ---------------------------------------------------------------- snapshot for the dashboard
 def snapshot(st: dict) -> dict:
     eq = equity(st)
@@ -587,7 +624,11 @@ def cycle(st, mkt) -> None:
         st["agents"]["executor"] = st["agents"]["executor"] or "nothing passed yet"
     risk(st, mkt)
     st["agents"]["logger"] = f"{st['counters']['killed']} killed · {len(st['log'])} reasons in log"
-    st["equity_curve"].append([now_iso(), round(equity(st), 2)])
+    eq = round(equity(st), 2)
+    ec = st["equity_curve"]
+    # one point per 5 min (or on change) so 600 points cover ~2 days, not 10 hours
+    if not ec or ec[-1][1] != eq or time.time() - datetime.fromisoformat(ec[-1][0].replace("Z", "+00:00")).timestamp() >= 300:
+        ec.append([now_iso(), eq])
 
 
 def main() -> int:

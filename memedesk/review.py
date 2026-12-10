@@ -11,10 +11,11 @@ import json
 import sys
 from datetime import datetime, timezone
 
-BASELINE = "2026-11-26T10:02:00Z"      # new risk rules live (11:02 Copenhagen)
-LOW_TRADES_CHECK = "2026-11-28T10:00:00Z"
+BASELINE = "2026-12-10T12:00:00Z"      # round 2: liq>=60k, mcap>=500k, new Analyst (13:00 Copenhagen)
+# round 1 (2026-11-26T10:02Z → 12-10): 42 trades, PF 0.41, 4 rugs = -$22.10 of -$23.85
+LOW_TRADES_CHECK = "2026-12-14T10:00:00Z"
 LOW_TRADES_MIN = 5
-EQUITY_ALERT = 110.0
+EQUITY_ALERT = 100.0                   # round 2 floor (round 1 ended at $110.61)
 REVIEW_AT = 40
 
 
@@ -66,7 +67,7 @@ def main(path):
     if "ALERT_EQUITY" in status:
         print(f"ADVARSEL: equity under ${EQUITY_ALERT:.0f}. Stop og gennemgå før flere handler.")
     if "LOW_TRADES" in status:
-        print(f"FÅ HANDLER: under {LOW_TRADES_MIN} siden de nye regler. Aftalt tiltag: sænk filter.min_mcap 300000 -> 150000.")
+        print(f"FÅ HANDLER: under {LOW_TRADES_MIN} siden de nye regler. Runde 2 har strammere filter (liq ≥60k, mcap ≥500k): gennemgå om filteret er for stramt, før noget ændres.")
 
     if "REVIEW_READY" not in status:
         return

@@ -7,11 +7,12 @@
   "filter": {
     "min_age_min": 30,
     "max_age_h": 72,
-    "min_mcap": 300000,
+    "min_mcap": 500000,
     "max_mcap": 20000000,
-    "min_liq": 40000,
+    "min_liq": 60000,
     "min_vol_1h": 50000,
     "max_pump_1h_pct": 80,
+    "max_pump_5m_pct": 15,
     "min_lp_locked_pct": 90,
     "max_top10_pct": 25,
     "max_dev_pct": 3,
@@ -20,13 +21,18 @@
   "analyst": {
     "min_score": 70,
     "weights": {
-      "momentum": 0.22,
-      "unique_buyers": 0.18,
-      "buy_sell": 0.18,
-      "holder_growth": 0.14,
-      "liq_mcap": 0.14,
-      "smart_wallets": 0.14
-    }
+      "momentum": 0.3,
+      "unique_buyers": 0.0,
+      "buy_sell": 0.25,
+      "holder_growth": 0.0,
+      "liq_mcap": 0.3,
+      "smart_wallets": 0.15
+    },
+    "buy_sell_sweet": [
+      1.3,
+      2.0
+    ],
+    "buy_sell_max": 3.5
   },
   "executor": {
     "max_pct_per_trade": 8,
