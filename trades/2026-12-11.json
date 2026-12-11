@@ -1,0 +1,118 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T21:05:54+00:00",
+  "trades": [
+    {
+      "time": "2026-12-11T14:30:18.569037",
+      "type": "SELL",
+      "ticker": "TSCO",
+      "price": 34.63,
+      "amount": 1122.0
+    },
+    {
+      "time": "2026-12-11T14:30:30.699386",
+      "type": "BUY",
+      "ticker": "EG",
+      "price": 402.61,
+      "amount": 102.0
+    },
+    {
+      "time": "2026-12-11T14:45:04.829835",
+      "type": "SELL",
+      "ticker": "DRI",
+      "price": 244.87,
+      "amount": 175.0
+    },
+    {
+      "time": "2026-12-11T14:45:08.827284",
+      "type": "SELL",
+      "ticker": "JKHY",
+      "price": 163.6,
+      "amount": 258.0
+    },
+    {
+      "time": "2026-12-11T14:45:13.995167",
+      "type": "SELL",
+      "ticker": "SO",
+      "price": 94.95,
+      "amount": 442.0
+    },
+    {
+      "time": "2026-12-11T14:45:19.876680",
+      "type": "BUY",
+      "ticker": "ZBRA",
+      "price": 316.2,
+      "amount": 130.0
+    },
+    {
+      "time": "2026-12-11T14:45:22.876453",
+      "type": "BUY",
+      "ticker": "EMR",
+      "price": 153.99,
+      "amount": 267.0
+    },
+    {
+      "time": "2026-12-11T14:45:26.082119",
+      "type": "BUY",
+      "ticker": "UPS",
+      "price": 109.25,
+      "amount": 376.0
+    },
+    {
+      "time": "2026-12-11T14:52:08.158062",
+      "type": "SELL",
+      "ticker": "MPC",
+      "price": 346.86,
+      "amount": 102.0
+    },
+    {
+      "time": "2026-12-11T14:52:17.700457",
+      "type": "BUY",
+      "ticker": "MET",
+      "price": 91.2,
+      "amount": 450.0
+    },
+    {
+      "time": "2026-12-11T15:18:13.319564",
+      "type": "SELL",
+      "ticker": "D",
+      "price": 65.09,
+      "amount": 549.0
+    },
+    {
+      "time": "2026-12-11T15:22:50.027332",
+      "type": "SELL",
+      "ticker": "AEE",
+      "price": 108.1,
+      "amount": 325.0
+    },
+    {
+      "time": "2026-12-11T17:11:52.372120",
+      "type": "SELL",
+      "ticker": "ALLE",
+      "price": 187.48,
+      "amount": 222.0
+    },
+    {
+      "time": "2026-12-11T17:55:50.132443",
+      "type": "SELL",
+      "ticker": "XEL",
+      "price": 76.66,
+      "amount": 466.0
+    },
+    {
+      "time": "2026-12-11T18:11:36.167743",
+      "type": "SELL",
+      "ticker": "EVRG",
+      "price": 82.87,
+      "amount": 428.0
+    },
+    {
+      "time": "2026-12-11T18:11:39.117486",
+      "type": "SELL",
+      "ticker": "PNW",
+      "price": 97.58,
+      "amount": 363.0
+    }
+  ]
+}
