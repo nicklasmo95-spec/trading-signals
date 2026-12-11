@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T20:50:29+00:00",
+  "trades": [
+    {
+      "ts": "2026-12-11T14:30:23",
+      "symbol": "CVX",
+      "side": "sell",
+      "qty": 23.7112,
+      "price": 200.32,
+      "notional": 4749.8364,
+      "reason": "stop_software",
+      "entry_date": "2026-11-09",
+      "entry_price": 210.87,
+      "pnl_usd": -250.15,
+      "ret_pct": -5.003,
+      "days_held": 24.0,
+      "ai_decision": "OFF",
+      "order_id": "d7bfc36d-0562-41aa-adb7-4255100df80a"
+    },
+    {
+      "ts": "2026-12-11T14:32:30",
+      "symbol": "SBUX",
+      "side": "buy",
+      "qty": 45.8505,
+      "price": 105.19,
+      "notional": 4823.01,
+      "reason": "RSI2 0.4",
+      "entry_date": "2026-12-11",
+      "entry_price": 105.19,
+      "pnl_usd": null,
+      "ret_pct": null,
+      "days_held": null,
+      "ai_decision": "ERROR",
+      "order_id": "527ee49d-8f15-4eb2-8567-e711b9b18fab"
+    }
+  ]
+}
