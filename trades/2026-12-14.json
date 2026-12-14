@@ -1,0 +1,174 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T21:05:45+00:00",
+  "trades": [
+    {
+      "time": "2026-12-14T14:30:43.333877",
+      "type": "SELL",
+      "ticker": "FDX",
+      "price": 297.81,
+      "amount": 134.0
+    },
+    {
+      "time": "2026-12-14T14:30:46.359059",
+      "type": "SELL",
+      "ticker": "LNT",
+      "price": 69.68,
+      "amount": 582.0
+    },
+    {
+      "time": "2026-12-14T14:30:49.070119",
+      "type": "SELL",
+      "ticker": "UNP",
+      "price": 286.7,
+      "amount": 126.0
+    },
+    {
+      "time": "2026-12-14T14:30:52.131594",
+      "type": "SELL",
+      "ticker": "FTV",
+      "price": 63.93,
+      "amount": 552.0
+    },
+    {
+      "time": "2026-12-14T14:30:55.097624",
+      "type": "SELL",
+      "ticker": "EXC",
+      "price": 43.6,
+      "amount": 925.0
+    },
+    {
+      "time": "2026-12-14T14:30:57.831138",
+      "type": "SELL",
+      "ticker": "GEHC",
+      "price": 78.39,
+      "amount": 518.0
+    },
+    {
+      "time": "2026-12-14T14:31:00.706954",
+      "type": "SELL",
+      "ticker": "APD",
+      "price": 294.47,
+      "amount": 137.0
+    },
+    {
+      "time": "2026-12-14T14:31:04.320763",
+      "type": "SELL",
+      "ticker": "SYY",
+      "price": 78.17,
+      "amount": 522.0
+    },
+    {
+      "time": "2026-12-14T14:31:07.108618",
+      "type": "SELL",
+      "ticker": "KDP",
+      "price": 32.95,
+      "amount": 1259.0
+    },
+    {
+      "time": "2026-12-14T14:31:13.629515",
+      "type": "BUY",
+      "ticker": "CVX",
+      "price": 198.44,
+      "amount": 206.0
+    },
+    {
+      "time": "2026-12-14T14:31:16.883819",
+      "type": "BUY",
+      "ticker": "WRB",
+      "price": 73.29,
+      "amount": 559.0
+    },
+    {
+      "time": "2026-12-14T14:31:23.596479",
+      "type": "BUY",
+      "ticker": "TRV",
+      "price": 379.66,
+      "amount": 108.0
+    },
+    {
+      "time": "2026-12-14T14:31:26.522063",
+      "type": "BUY",
+      "ticker": "ALL",
+      "price": 251.17,
+      "amount": 163.0
+    },
+    {
+      "time": "2026-12-14T14:31:29.510066",
+      "type": "BUY",
+      "ticker": "AFL",
+      "price": 117.04,
+      "amount": 350.0
+    },
+    {
+      "time": "2026-12-14T14:32:39.968911",
+      "type": "BUY",
+      "ticker": "APD",
+      "price": 294.47,
+      "amount": 139.0
+    },
+    {
+      "time": "2026-12-14T14:32:43.099867",
+      "type": "BUY",
+      "ticker": "DUK",
+      "price": 126.87,
+      "amount": 323.0
+    },
+    {
+      "time": "2026-12-14T14:32:46.197793",
+      "type": "BUY",
+      "ticker": "PAYX",
+      "price": 110.64,
+      "amount": 370.0
+    },
+    {
+      "time": "2026-12-14T14:32:49.763937",
+      "type": "BUY",
+      "ticker": "CINF",
+      "price": 176.56,
+      "amount": 232.0
+    },
+    {
+      "time": "2026-12-14T14:32:52.684791",
+      "type": "BUY",
+      "ticker": "COST",
+      "price": 1049.18,
+      "amount": 39.0
+    },
+    {
+      "time": "2026-12-14T14:34:02.053959",
+      "type": "BUY",
+      "ticker": "CPAY",
+      "price": 436.41,
+      "amount": 93.0
+    },
+    {
+      "time": "2026-12-14T14:34:05.030291",
+      "type": "BUY",
+      "ticker": "ACGL",
+      "price": 100.19,
+      "amount": 408.0
+    },
+    {
+      "time": "2026-12-14T14:35:17.415506",
+      "type": "BUY",
+      "ticker": "AIZ",
+      "price": 300.36,
+      "amount": 136.0
+    },
+    {
+      "time": "2026-12-14T14:37:35.309425",
+      "type": "BUY",
+      "ticker": "SBUX",
+      "price": 102.76,
+      "amount": 398.0
+    },
+    {
+      "time": "2026-12-14T14:38:46.414394",
+      "type": "BUY",
+      "ticker": "SO",
+      "price": 92.46,
+      "amount": 442.0
+    }
+  ]
+}
