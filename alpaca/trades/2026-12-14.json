@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T20:50:30+00:00",
+  "trades": [
+    {
+      "ts": "2026-12-14T20:43:46",
+      "symbol": "OTIS",
+      "side": "sell",
+      "qty": 64.6217,
+      "price": 69.91,
+      "notional": 4517.6998,
+      "reason": "stop_boers",
+      "entry_date": "2026-11-13",
+      "entry_price": 77.68,
+      "pnl_usd": -502.11,
+      "ret_pct": -10.003,
+      "days_held": 21.0,
+      "ai_decision": "APPROVE",
+      "order_id": "d84c252b-dfc8-4396-ab49-cf48054a6e51"
+    }
+  ]
+}
