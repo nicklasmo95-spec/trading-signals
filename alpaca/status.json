@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-15T12:00:52+00:00",
+  "updated_at": "2026-12-15T14:32:16+00:00",
   "ok": true,
   "broker": "alpaca",
   "mode": "PAPER",
   "ai_mode": "shadow",
   "halted": false,
-  "last_event": "scan",
+  "last_event": "køb",
   "account": {
-    "equity": 95603.79,
-    "cash": 8993.35,
-    "day_pl": 234.2,
-    "day_pl_pct": 0.25
+    "equity": 95306.86,
+    "cash": 4227.12,
+    "day_pl": -62.73,
+    "day_pl_pct": -0.07
   },
   "max_positions": 20,
   "positions": [
@@ -23,8 +23,8 @@
       "days": 22,
       "ai_decision": "APPROVE",
       "protected": true,
-      "price": 103.67,
-      "upl_pct": -3.96
+      "price": 103.83,
+      "upl_pct": -3.8
     },
     {
       "ticker": "ACN",
@@ -35,8 +35,8 @@
       "days": 17,
       "ai_decision": "APPROVE",
       "protected": true,
-      "price": 233.96,
-      "upl_pct": 5.0
+      "price": 231.76,
+      "upl_pct": 4.02
     },
     {
       "ticker": "AIZ",
@@ -47,8 +47,8 @@
       "days": 8,
       "ai_decision": "APPROVE",
       "protected": true,
-      "price": 300.92,
-      "upl_pct": -5.21
+      "price": 300.06,
+      "upl_pct": -5.48
     },
     {
       "ticker": "AMCR",
@@ -71,8 +71,8 @@
       "days": 8,
       "ai_decision": "VETO",
       "protected": true,
-      "price": 220.68,
-      "upl_pct": -0.84
+      "price": 218.96,
+      "upl_pct": -1.62
     },
     {
       "ticker": "CTSH",
@@ -83,8 +83,20 @@
       "days": 18,
       "ai_decision": "APPROVE",
       "protected": true,
-      "price": 60.63,
-      "upl_pct": 3.85
+      "price": 59.99,
+      "upl_pct": 2.76
+    },
+    {
+      "ticker": "CVX",
+      "qty": 24.41466,
+      "entry_price": 195.22,
+      "entry_date": "2026-12-15",
+      "stop": 175.7,
+      "days": 1,
+      "ai_decision": "ERROR",
+      "protected": true,
+      "price": 195.57,
+      "upl_pct": 0.18
     },
     {
       "ticker": "D",
@@ -95,8 +107,8 @@
       "days": 22,
       "ai_decision": "VETO",
       "protected": true,
-      "price": 63.66,
-      "upl_pct": -5.57
+      "price": 63.87,
+      "upl_pct": -5.26
     },
     {
       "ticker": "DOC",
@@ -106,9 +118,9 @@
       "stop": 17.58,
       "days": 17,
       "ai_decision": "APPROVE",
-      "protected": false,
-      "price": 20.0,
-      "upl_pct": 2.41
+      "protected": true,
+      "price": 20.08,
+      "upl_pct": 2.82
     },
     {
       "ticker": "EBAY",
@@ -119,8 +131,8 @@
       "days": 8,
       "ai_decision": "APPROVE",
       "protected": true,
-      "price": 103.51,
-      "upl_pct": -4.94
+      "price": 103.92,
+      "upl_pct": -4.57
     },
     {
       "ticker": "ETR",
@@ -131,8 +143,8 @@
       "days": 19,
       "ai_decision": "APPROVE",
       "protected": true,
-      "price": 100.44,
-      "upl_pct": -7.02
+      "price": 101.15,
+      "upl_pct": -6.36
     },
     {
       "ticker": "GPN",
@@ -143,8 +155,8 @@
       "days": 22,
       "ai_decision": "VETO",
       "protected": true,
-      "price": 86.3,
-      "upl_pct": -3.19
+      "price": 86.35,
+      "upl_pct": -3.13
     },
     {
       "ticker": "IFF",
@@ -155,8 +167,8 @@
       "days": 22,
       "ai_decision": "APPROVE",
       "protected": true,
-      "price": 81.08,
-      "upl_pct": -0.08
+      "price": 80.87,
+      "upl_pct": -0.35
     },
     {
       "ticker": "ILMN",
@@ -167,8 +179,8 @@
       "days": 20,
       "ai_decision": "APPROVE",
       "protected": true,
-      "price": 200.93,
-      "upl_pct": -0.26
+      "price": 200.73,
+      "upl_pct": -0.35
     },
     {
       "ticker": "IQV",
@@ -215,8 +227,8 @@
       "days": 3,
       "ai_decision": "ERROR",
       "protected": true,
-      "price": 104.42,
-      "upl_pct": -0.73
+      "price": 104.54,
+      "upl_pct": -0.62
     },
     {
       "ticker": "VRTX",
@@ -227,8 +239,8 @@
       "days": 21,
       "ai_decision": "APPROVE",
       "protected": true,
-      "price": 529.81,
-      "upl_pct": -3.03
+      "price": 526.77,
+      "upl_pct": -3.58
     },
     {
       "ticker": "ZBH",
@@ -238,9 +250,9 @@
       "stop": 91.66,
       "days": 21,
       "ai_decision": "APPROVE",
-      "protected": false,
-      "price": 106.34,
-      "upl_pct": 4.42
+      "protected": true,
+      "price": 107.93,
+      "upl_pct": 5.98
     }
   ],
   "rules": {
