@@ -1,0 +1,146 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T21:05:53+00:00",
+  "trades": [
+    {
+      "time": "2026-12-15T14:30:54.802036",
+      "type": "SELL",
+      "ticker": "EG",
+      "price": 388.39,
+      "amount": 90.0
+    },
+    {
+      "time": "2026-12-15T14:30:57.566786",
+      "type": "SELL",
+      "ticker": "UPS",
+      "price": 108.61,
+      "amount": 376.0
+    },
+    {
+      "time": "2026-12-15T14:31:00.387537",
+      "type": "SELL",
+      "ticker": "EMR",
+      "price": 154.57,
+      "amount": 267.0
+    },
+    {
+      "time": "2026-12-15T14:31:03.284798",
+      "type": "SELL",
+      "ticker": "ZBRA",
+      "price": 304.31,
+      "amount": 115.0
+    },
+    {
+      "time": "2026-12-15T14:31:06.289497",
+      "type": "SELL",
+      "ticker": "MET",
+      "price": 88.07,
+      "amount": 396.0
+    },
+    {
+      "time": "2026-12-15T14:31:15.969267",
+      "type": "BUY",
+      "ticker": "GILD",
+      "price": 159.73,
+      "amount": 254.0
+    },
+    {
+      "time": "2026-12-15T14:31:18.937679",
+      "type": "BUY",
+      "ticker": "BBY",
+      "price": 94.22,
+      "amount": 431.0
+    },
+    {
+      "time": "2026-12-15T14:31:24.251952",
+      "type": "BUY",
+      "ticker": "ROP",
+      "price": 457.35,
+      "amount": 88.0
+    },
+    {
+      "time": "2026-12-15T14:31:27.218635",
+      "type": "BUY",
+      "ticker": "ERIE",
+      "price": 262.97,
+      "amount": 154.0
+    },
+    {
+      "time": "2026-12-15T14:31:30.358548",
+      "type": "BUY",
+      "ticker": "EXR",
+      "price": 155.62,
+      "amount": 261.0
+    },
+    {
+      "time": "2026-12-15T14:45:02.631880",
+      "type": "SELL",
+      "ticker": "EXR",
+      "price": 157.91,
+      "amount": 261.0
+    },
+    {
+      "time": "2026-12-15T14:45:05.316680",
+      "type": "SELL",
+      "ticker": "ERIE",
+      "price": 274.18,
+      "amount": 154.0
+    },
+    {
+      "time": "2026-12-15T14:45:11.985186",
+      "type": "BUY",
+      "ticker": "PSA",
+      "price": 324.64,
+      "amount": 124.0
+    },
+    {
+      "time": "2026-12-15T14:45:15.504214",
+      "type": "BUY",
+      "ticker": "CRL",
+      "price": 326.58,
+      "amount": 124.0
+    },
+    {
+      "time": "2026-12-15T14:47:28.748451",
+      "type": "SELL",
+      "ticker": "SBUX",
+      "price": 104.7,
+      "amount": 398.0
+    },
+    {
+      "time": "2026-12-15T14:47:34.780683",
+      "type": "BUY",
+      "ticker": "COP",
+      "price": 125.24,
+      "amount": 323.0
+    },
+    {
+      "time": "2026-12-15T15:50:11.885648",
+      "type": "SELL",
+      "ticker": "PAYX",
+      "price": 106.77,
+      "amount": 370.0
+    },
+    {
+      "time": "2026-12-15T15:50:19.384068",
+      "type": "BUY",
+      "ticker": "ERIE",
+      "price": 259.82,
+      "amount": 155.0
+    },
+    {
+      "time": "2026-12-15T20:54:06.903729",
+      "type": "SELL",
+      "ticker": "CVX",
+      "price": 191.58,
+      "amount": 206.0
+    },
+    {
+      "time": "2026-12-15T20:54:15.058085",
+      "type": "BUY",
+      "ticker": "EG",
+      "price": 388.45,
+      "amount": 102.0
+    }
+  ]
+}
