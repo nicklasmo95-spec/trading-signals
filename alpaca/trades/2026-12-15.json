@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T20:50:32+00:00",
+  "trades": [
+    {
+      "ts": "2026-12-15T14:32:16",
+      "symbol": "CVX",
+      "side": "buy",
+      "qty": 24.4147,
+      "price": 195.22,
+      "notional": 4766.23,
+      "reason": "RSI2 0.5",
+      "entry_date": "2026-12-15",
+      "entry_price": 195.22,
+      "pnl_usd": null,
+      "ret_pct": null,
+      "days_held": null,
+      "ai_decision": "ERROR",
+      "order_id": "a342aa86-bd1d-4b29-8b39-a7f6c5665ad6"
+    }
+  ]
+}
