@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T21:05:03+00:00",
+  "trades": [
+    {
+      "time": "2026-12-16T14:30:24.417467",
+      "type": "SELL",
+      "ticker": "APD",
+      "price": 283.44,
+      "amount": 123.0
+    },
+    {
+      "time": "2026-12-16T14:30:36.464203",
+      "type": "BUY",
+      "ticker": "EXR",
+      "price": 152.64,
+      "amount": 261.0
+    },
+    {
+      "time": "2026-12-16T14:45:16.828323",
+      "type": "SELL",
+      "ticker": "CINF",
+      "price": 177.13,
+      "amount": 232.0
+    },
+    {
+      "time": "2026-12-16T14:45:22.574889",
+      "type": "SELL",
+      "ticker": "CRL",
+      "price": 326.0,
+      "amount": 124.0
+    },
+    {
+      "time": "2026-12-16T14:45:26.761038",
+      "type": "SELL",
+      "ticker": "EG",
+      "price": 391.52,
+      "amount": 102.0
+    },
+    {
+      "time": "2026-12-16T14:45:32.162014",
+      "type": "BUY",
+      "ticker": "CHD",
+      "price": 109.16,
+      "amount": 366.0
+    },
+    {
+      "time": "2026-12-16T14:46:41.773951",
+      "type": "BUY",
+      "ticker": "EG",
+      "price": 388.66,
+      "amount": 102.0
+    },
+    {
+      "time": "2026-12-16T14:46:44.887155",
+      "type": "BUY",
+      "ticker": "CINF",
+      "price": 173.26,
+      "amount": 230.0
+    },
+    {
+      "time": "2026-12-16T14:50:06.268935",
+      "type": "SELL",
+      "ticker": "CPAY",
+      "price": 437.05,
+      "amount": 93.0
+    },
+    {
+      "time": "2026-12-16T14:54:48.399634",
+      "type": "BUY",
+      "ticker": "CPAY",
+      "price": 436.78,
+      "amount": 91.0
+    },
+    {
+      "time": "2026-12-16T14:55:57.235779",
+      "type": "SELL",
+      "ticker": "CPAY",
+      "price": 436.6,
+      "amount": 91.0
+    },
+    {
+      "time": "2026-12-16T14:57:09.737188",
+      "type": "BUY",
+      "ticker": "CPAY",
+      "price": 435.77,
+      "amount": 91.0
+    },
+    {
+      "time": "2026-12-16T15:07:51.162522",
+      "type": "SELL",
+      "ticker": "ERIE",
+      "price": 248.7,
+      "amount": 136.0
+    },
+    {
+      "time": "2026-12-16T15:28:04.430703",
+      "type": "SELL",
+      "ticker": "CPAY",
+      "price": 438.5,
+      "amount": 91.0
+    },
+    {
+      "time": "2026-12-16T17:30:01.727514",
+      "type": "SELL",
+      "ticker": "EXR",
+      "price": 154.64,
+      "amount": 261.0
+    },
+    {
+      "time": "2026-12-16T17:53:39.577382",
+      "type": "SELL",
+      "ticker": "CHD",
+      "price": 110.72,
+      "amount": 366.0
+    },
+    {
+      "time": "2026-12-16T20:52:15.604019",
+      "type": "BUY",
+      "ticker": "CHD",
+      "price": 110.04,
+      "amount": 365.0
+    }
+  ]
+}
