@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-15",
-  "generated_at": "2026-12-15T12:00:51+00:00",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T12:01:04+00:00",
   "broker": "alpaca",
   "ai_mode": "shadow",
   "rule": "RSI-2 < 10 og kurs > SMA200 udløser køb; listen er de 20 laveste RSI-2 over SMA200",
@@ -12,9 +12,7 @@
       "sma200": 195.66,
       "pct_over_sma200": 0.62,
       "buy_signal_now": true,
-      "rank": 1,
-      "ai_decision": "ERROR",
-      "ai_reason": "Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011Ci3UWpTmiUYbrUdkeDaJt'}"
+      "rank": 1
     },
     {
       "ticker": "GILD",
@@ -25,7 +23,7 @@
       "buy_signal_now": true,
       "rank": 2,
       "ai_decision": "ERROR",
-      "ai_reason": "Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011Ci3UWqgBbstzyRmdbqNgZ'}"
+      "ai_reason": "Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011Ci5NLmrXjPGcbgpeWRT65'}"
     },
     {
       "ticker": "BBY",
@@ -36,7 +34,7 @@
       "buy_signal_now": true,
       "rank": 3,
       "ai_decision": "ERROR",
-      "ai_reason": "Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011Ci3UWrihSMYkRqBronrV6'}"
+      "ai_reason": "Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011Ci5NLo1jGazNgyd8nxr2q'}"
     },
     {
       "ticker": "PAYX",
@@ -47,7 +45,7 @@
       "buy_signal_now": true,
       "rank": 4,
       "ai_decision": "ERROR",
-      "ai_reason": "Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011Ci3UWsjDjyhqQDisw8yS3'}"
+      "ai_reason": "Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011Ci5NLp4yjpM2D573RoX7b'}"
     },
     {
       "ticker": "COP",
@@ -58,7 +56,7 @@
       "buy_signal_now": true,
       "rank": 5,
       "ai_decision": "ERROR",
-      "ai_reason": "Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011Ci3UWtjjReLkxjxTHogyT'}"
+      "ai_reason": "Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011Ci5NLq7UyDLDLY2eGw2w5'}"
     },
     {
       "ticker": "ROP",
@@ -69,7 +67,7 @@
       "buy_signal_now": true,
       "rank": 6,
       "ai_decision": "ERROR",
-      "ai_reason": "Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011Ci3UWukGAYfH5J7Ccb71j'}"
+      "ai_reason": "Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011Ci5NLrAEgo3DBCivN7uMC'}"
     },
     {
       "ticker": "SO",
