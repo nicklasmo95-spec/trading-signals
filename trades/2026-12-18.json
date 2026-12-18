@@ -1,0 +1,223 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T21:05:51+00:00",
+  "trades": [
+    {
+      "time": "2026-12-18T14:30:57.678510",
+      "type": "SELL",
+      "ticker": "WRB",
+      "price": 71.69,
+      "amount": 559.0
+    },
+    {
+      "time": "2026-12-18T14:31:00.599294",
+      "type": "SELL",
+      "ticker": "COST",
+      "price": 1018.89,
+      "amount": 35.0
+    },
+    {
+      "time": "2026-12-18T14:31:04.060212",
+      "type": "SELL",
+      "ticker": "DUK",
+      "price": 125.3,
+      "amount": 323.0
+    },
+    {
+      "time": "2026-12-18T14:31:07.374352",
+      "type": "SELL",
+      "ticker": "SO",
+      "price": 91.7,
+      "amount": 442.0
+    },
+    {
+      "time": "2026-12-18T14:31:12.624995",
+      "type": "SELL",
+      "ticker": "KIM",
+      "price": 24.54,
+      "amount": 1665.0
+    },
+    {
+      "time": "2026-12-18T14:31:20.292486",
+      "type": "BUY",
+      "ticker": "LLY",
+      "price": 1325.34,
+      "amount": 30.0
+    },
+    {
+      "time": "2026-12-18T14:31:24.321149",
+      "type": "BUY",
+      "ticker": "MAS",
+      "price": 77.12,
+      "amount": 526.0
+    },
+    {
+      "time": "2026-12-18T14:31:28.795914",
+      "type": "BUY",
+      "ticker": "PKG",
+      "price": 231.13,
+      "amount": 175.0
+    },
+    {
+      "time": "2026-12-18T14:31:32.704919",
+      "type": "BUY",
+      "ticker": "KMB",
+      "price": 102.3,
+      "amount": 396.0
+    },
+    {
+      "time": "2026-12-18T14:31:35.832359",
+      "type": "BUY",
+      "ticker": "CLX",
+      "price": 108.76,
+      "amount": 372.0
+    },
+    {
+      "time": "2026-12-18T14:32:48.323178",
+      "type": "BUY",
+      "ticker": "CL",
+      "price": 94.19,
+      "amount": 430.0
+    },
+    {
+      "time": "2026-12-18T14:41:18.297948",
+      "type": "BUY",
+      "ticker": "KO",
+      "price": 92.7,
+      "amount": 436.0
+    },
+    {
+      "time": "2026-12-18T14:42:36.072674",
+      "type": "BUY",
+      "ticker": "FOX",
+      "price": 60.98,
+      "amount": 663.0
+    },
+    {
+      "time": "2026-12-18T14:46:01.716824",
+      "type": "SELL",
+      "ticker": "ROP",
+      "price": 451.0,
+      "amount": 78.0
+    },
+    {
+      "time": "2026-12-18T14:46:04.812575",
+      "type": "SELL",
+      "ticker": "GILD",
+      "price": 155.9,
+      "amount": 223.0
+    },
+    {
+      "time": "2026-12-18T14:46:07.986586",
+      "type": "SELL",
+      "ticker": "CHD",
+      "price": 109.99,
+      "amount": 365.0
+    },
+    {
+      "time": "2026-12-18T14:46:11.126803",
+      "type": "SELL",
+      "ticker": "HST",
+      "price": 24.03,
+      "amount": 1693.0
+    },
+    {
+      "time": "2026-12-18T14:46:14.107382",
+      "type": "SELL",
+      "ticker": "WMT",
+      "price": 120.85,
+      "amount": 335.0
+    },
+    {
+      "time": "2026-12-18T14:46:16.954167",
+      "type": "SELL",
+      "ticker": "ED",
+      "price": 114.98,
+      "amount": 353.0
+    },
+    {
+      "time": "2026-12-18T14:46:21.425545",
+      "type": "SELL",
+      "ticker": "CTSH",
+      "price": 59.24,
+      "amount": 696.0
+    },
+    {
+      "time": "2026-12-18T14:46:24.465756",
+      "type": "SELL",
+      "ticker": "WM",
+      "price": 236.85,
+      "amount": 171.0
+    },
+    {
+      "time": "2026-12-18T15:01:17.699563",
+      "type": "SELL",
+      "ticker": "BRO",
+      "price": 72.18,
+      "amount": 564.0
+    },
+    {
+      "time": "2026-12-18T15:13:33.679031",
+      "type": "SELL",
+      "ticker": "CL",
+      "price": 94.82,
+      "amount": 430.0
+    },
+    {
+      "time": "2026-12-18T15:13:36.551618",
+      "type": "SELL",
+      "ticker": "KO",
+      "price": 93.2,
+      "amount": 436.0
+    },
+    {
+      "time": "2026-12-18T15:24:38.718100",
+      "type": "SELL",
+      "ticker": "CLX",
+      "price": 109.86,
+      "amount": 372.0
+    },
+    {
+      "time": "2026-12-18T15:25:46.604165",
+      "type": "SELL",
+      "ticker": "LMT",
+      "price": 590.81,
+      "amount": 69.0
+    },
+    {
+      "time": "2026-12-18T15:43:25.559612",
+      "type": "SELL",
+      "ticker": "SJM",
+      "price": 125.43,
+      "amount": 324.0
+    },
+    {
+      "time": "2026-12-18T16:12:55.889042",
+      "type": "SELL",
+      "ticker": "OMC",
+      "price": 87.1,
+      "amount": 470.0
+    },
+    {
+      "time": "2026-12-18T16:12:59.726218",
+      "type": "SELL",
+      "ticker": "FOX",
+      "price": 61.8,
+      "amount": 663.0
+    },
+    {
+      "time": "2026-12-18T16:16:16.695457",
+      "type": "SELL",
+      "ticker": "KMB",
+      "price": 103.17,
+      "amount": 396.0
+    },
+    {
+      "time": "2026-12-18T16:18:29.584299",
+      "type": "SELL",
+      "ticker": "MAS",
+      "price": 77.92,
+      "amount": 526.0
+    }
+  ]
+}
