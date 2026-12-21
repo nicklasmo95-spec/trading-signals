@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T21:05:41+00:00",
+  "trades": [
+    {
+      "time": "2026-12-21T14:30:36.972420",
+      "type": "BUY",
+      "ticker": "HAS",
+      "price": 112.35,
+      "amount": 362.0
+    },
+    {
+      "time": "2026-12-21T14:31:46.628489",
+      "type": "BUY",
+      "ticker": "ESS",
+      "price": 270.63,
+      "amount": 150.0
+    },
+    {
+      "time": "2026-12-21T14:32:50.952637",
+      "type": "SELL",
+      "ticker": "ESS",
+      "price": 270.63,
+      "amount": 150.0
+    },
+    {
+      "time": "2026-12-21T14:34:04.511323",
+      "type": "BUY",
+      "ticker": "ESS",
+      "price": 270.63,
+      "amount": 150.0
+    },
+    {
+      "time": "2026-12-21T14:38:25.853988",
+      "type": "SELL",
+      "ticker": "ESS",
+      "price": 270.63,
+      "amount": 150.0
+    },
+    {
+      "time": "2026-12-21T14:39:36.072189",
+      "type": "BUY",
+      "ticker": "ESS",
+      "price": 270.63,
+      "amount": 150.0
+    },
+    {
+      "time": "2026-12-21T14:41:47.446916",
+      "type": "BUY",
+      "ticker": "ZBH",
+      "price": 103.73,
+      "amount": 391.0
+    },
+    {
+      "time": "2026-12-21T14:42:52.434181",
+      "type": "SELL",
+      "ticker": "ESS",
+      "price": 270.63,
+      "amount": 150.0
+    },
+    {
+      "time": "2026-12-21T14:44:02.619124",
+      "type": "BUY",
+      "ticker": "ESS",
+      "price": 270.63,
+      "amount": 150.0
+    },
+    {
+      "time": "2026-12-21T14:45:07.372365",
+      "type": "SELL",
+      "ticker": "ESS",
+      "price": 270.63,
+      "amount": 150.0
+    },
+    {
+      "time": "2026-12-21T14:46:15.773470",
+      "type": "SELL",
+      "ticker": "PKG",
+      "price": 230.97,
+      "amount": 175.0
+    },
+    {
+      "time": "2026-12-21T14:46:19.046774",
+      "type": "SELL",
+      "ticker": "ZBH",
+      "price": 105.0,
+      "amount": 391.0
+    },
+    {
+      "time": "2026-12-21T14:47:28.122705",
+      "type": "BUY",
+      "ticker": "ZBH",
+      "price": 105.0,
+      "amount": 386.0
+    },
+    {
+      "time": "2026-12-21T14:48:32.885642",
+      "type": "SELL",
+      "ticker": "ZBH",
+      "price": 105.0,
+      "amount": 386.0
+    },
+    {
+      "time": "2026-12-21T14:49:41.935713",
+      "type": "BUY",
+      "ticker": "ZBH",
+      "price": 104.54,
+      "amount": 387.0
+    },
+    {
+      "time": "2026-12-21T14:50:46.616465",
+      "type": "SELL",
+      "ticker": "ZBH",
+      "price": 104.54,
+      "amount": 387.0
+    },
+    {
+      "time": "2026-12-21T14:51:55.785502",
+      "type": "BUY",
+      "ticker": "ZBH",
+      "price": 104.54,
+      "amount": 387.0
+    },
+    {
+      "time": "2026-12-21T14:53:00.974360",
+      "type": "SELL",
+      "ticker": "ZBH",
+      "price": 104.3,
+      "amount": 387.0
+    },
+    {
+      "time": "2026-12-21T14:54:09.787485",
+      "type": "BUY",
+      "ticker": "ZBH",
+      "price": 104.35,
+      "amount": 388.0
+    },
+    {
+      "time": "2026-12-21T14:55:14.708028",
+      "type": "SELL",
+      "ticker": "ZBH",
+      "price": 104.06,
+      "amount": 388.0
+    },
+    {
+      "time": "2026-12-21T14:58:32.709539",
+      "type": "BUY",
+      "ticker": "ZBH",
+      "price": 103.6,
+      "amount": 391.0
+    },
+    {
+      "time": "2026-12-21T15:05:06.755360",
+      "type": "BUY",
+      "ticker": "CLX",
+      "price": 108.6,
+      "amount": 373.0
+    },
+    {
+      "time": "2026-12-21T15:06:14.038528",
+      "type": "BUY",
+      "ticker": "ESS",
+      "price": 269.97,
+      "amount": 150.0
+    },
+    {
+      "time": "2026-12-21T15:37:31.526823",
+      "type": "SELL",
+      "ticker": "HAS",
+      "price": 107.5,
+      "amount": 318.0
+    },
+    {
+      "time": "2026-12-21T17:07:47.998655",
+      "type": "BUY",
+      "ticker": "MDT",
+      "price": 92.17,
+      "amount": 438.0
+    },
+    {
+      "time": "2026-12-21T17:52:51.830599",
+      "type": "SELL",
+      "ticker": "ESS",
+      "price": 271.22,
+      "amount": 150.0
+    },
+    {
+      "time": "2026-12-21T20:57:31.394303",
+      "type": "BUY",
+      "ticker": "AWK",
+      "price": 151.82,
+      "amount": 266.0
+    }
+  ]
+}
