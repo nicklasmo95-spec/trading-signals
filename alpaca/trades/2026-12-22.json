@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T20:50:46+00:00",
+  "trades": [
+    {
+      "ts": "2026-12-22T14:32:29",
+      "symbol": "LLY",
+      "side": "buy",
+      "qty": 3.6089,
+      "price": 1338.57,
+      "notional": 4830.75,
+      "reason": "RSI2 0.9",
+      "entry_date": "2026-12-22",
+      "entry_price": 1338.57,
+      "pnl_usd": null,
+      "ret_pct": null,
+      "days_held": null,
+      "ai_decision": "ERROR",
+      "order_id": "343ef852-4999-4fd4-a2d6-06f639df2058"
+    }
+  ]
+}
