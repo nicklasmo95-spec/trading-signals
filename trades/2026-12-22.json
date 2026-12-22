@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T21:05:28+00:00",
+  "trades": [
+    {
+      "time": "2026-12-22T14:30:56.590314",
+      "type": "SELL",
+      "ticker": "LLY",
+      "price": 1314.58,
+      "amount": 30.0
+    },
+    {
+      "time": "2026-12-22T14:32:09.298420",
+      "type": "BUY",
+      "ticker": "MAS",
+      "price": 77.26,
+      "amount": 525.0
+    },
+    {
+      "time": "2026-12-22T14:33:13.070484",
+      "type": "SELL",
+      "ticker": "MAS",
+      "price": 77.26,
+      "amount": 525.0
+    },
+    {
+      "time": "2026-12-22T14:34:24.131018",
+      "type": "BUY",
+      "ticker": "MAS",
+      "price": 77.26,
+      "amount": 524.0
+    },
+    {
+      "time": "2026-12-22T14:35:28.024739",
+      "type": "SELL",
+      "ticker": "MAS",
+      "price": 77.26,
+      "amount": 524.0
+    },
+    {
+      "time": "2026-12-22T14:36:39.336035",
+      "type": "BUY",
+      "ticker": "MAS",
+      "price": 77.26,
+      "amount": 524.0
+    },
+    {
+      "time": "2026-12-22T14:37:42.883662",
+      "type": "SELL",
+      "ticker": "MAS",
+      "price": 77.26,
+      "amount": 524.0
+    },
+    {
+      "time": "2026-12-22T14:38:53.690645",
+      "type": "BUY",
+      "ticker": "MAS",
+      "price": 77.26,
+      "amount": 524.0
+    },
+    {
+      "time": "2026-12-22T14:39:57.232992",
+      "type": "SELL",
+      "ticker": "MAS",
+      "price": 77.26,
+      "amount": 524.0
+    },
+    {
+      "time": "2026-12-22T14:45:22.311781",
+      "type": "SELL",
+      "ticker": "ZBH",
+      "price": 104.41,
+      "amount": 391.0
+    },
+    {
+      "time": "2026-12-22T14:45:25.332476",
+      "type": "SELL",
+      "ticker": "MDT",
+      "price": 93.43,
+      "amount": 438.0
+    },
+    {
+      "time": "2026-12-22T14:45:28.027623",
+      "type": "SELL",
+      "ticker": "AWK",
+      "price": 153.4,
+      "amount": 266.0
+    },
+    {
+      "time": "2026-12-22T14:58:22.665140",
+      "type": "BUY",
+      "ticker": "LLY",
+      "price": 1325.25,
+      "amount": 30.0
+    },
+    {
+      "time": "2026-12-22T14:59:27.906332",
+      "type": "SELL",
+      "ticker": "LLY",
+      "price": 1326.51,
+      "amount": 30.0
+    },
+    {
+      "time": "2026-12-22T15:02:46.416289",
+      "type": "BUY",
+      "ticker": "LLY",
+      "price": 1324.0,
+      "amount": 30.0
+    },
+    {
+      "time": "2026-12-22T15:03:56.552867",
+      "type": "SELL",
+      "ticker": "LLY",
+      "price": 1324.1,
+      "amount": 30.0
+    },
+    {
+      "time": "2026-12-22T20:45:25.697105",
+      "type": "BUY",
+      "ticker": "INCY",
+      "price": 114.71,
+      "amount": 353.0
+    }
+  ]
+}
