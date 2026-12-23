@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-22",
-  "generated_at": "2026-12-22T11:00:56+00:00",
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T11:01:36+00:00",
   "rule": "RSI-2 < 10 og kurs > SMA200 udloeser koeb; listen er de 20 laveste RSI-2 over SMA200",
   "candidates": [
     {
