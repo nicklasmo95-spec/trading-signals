@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-22",
-  "generated_at": "2026-12-22T12:01:06+00:00",
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T12:00:57+00:00",
   "broker": "alpaca",
   "ai_mode": "shadow",
   "rule": "RSI-2 < 10 og kurs > SMA200 udløser køb; listen er de 20 laveste RSI-2 over SMA200",
@@ -12,9 +12,7 @@
       "sma200": 1150.7,
       "pct_over_sma200": 14.23,
       "buy_signal_now": true,
-      "rank": 1,
-      "ai_decision": "ERROR",
-      "ai_reason": "Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CiGjCQqjxKMHimoSV5Tn8'}"
+      "rank": 1
     },
     {
       "ticker": "ZBH",
@@ -34,7 +32,7 @@
       "buy_signal_now": true,
       "rank": 3,
       "ai_decision": "ERROR",
-      "ai_reason": "Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CiGjCS7eXS12E9oYbv59b'}"
+      "ai_reason": "Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CiJczfxp8bruirJ1kvPaV'}"
     },
     {
       "ticker": "CLX",
@@ -45,7 +43,7 @@
       "buy_signal_now": true,
       "rank": 4,
       "ai_decision": "ERROR",
-      "ai_reason": "Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CiGjCTAQ89jNjJYhDFA2P'}"
+      "ai_reason": "Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CiJczh9jnbRFqM2yiquWz'}"
     },
     {
       "ticker": "AWK",
@@ -56,7 +54,7 @@
       "buy_signal_now": true,
       "rank": 5,
       "ai_decision": "ERROR",
-      "ai_reason": "Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CiGjCUAvTnQqvUJWb8ALo'}"
+      "ai_reason": "Error code: 401 - {'type': 'error', 'error': {'type': 'authentication_error', 'message': 'invalid x-api-key'}, 'request_id': 'req_011CiJcziEV4fyhNGGkoekDi'}"
     },
     {
       "ticker": "MDT",
