@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T11:01:55+00:00",
+  "rule": "RSI-2 < 10 og kurs > SMA200 udloeser koeb; listen er de 20 laveste RSI-2 over SMA200",
+  "candidates": [
+    {
+      "rank": 1,
+      "ticker": "TGT",
+      "rsi2": 15.9,
+      "close": 157.95,
+      "sma200": 142.4,
+      "pct_over_sma200": 10.92,
+      "buy_signal_now": false
+    },
+    {
+      "rank": 2,
+      "ticker": "TDY",
+      "rsi2": 27.89,
+      "close": 667.25,
+      "sma200": 634.29,
+      "pct_over_sma200": 5.2,
+      "buy_signal_now": false
+    },
+    {
+      "rank": 3,
+      "ticker": "DG",
+      "rsi2": 30.06,
+      "close": 139.51,
+      "sma200": 122.78,
+      "pct_over_sma200": 13.63,
+      "buy_signal_now": false
+    },
+    {
+      "rank": 4,
+      "ticker": "NCLH",
+      "rsi2": 32.27,
+      "close": 18.45,
+      "sma200": 17.9,
+      "pct_over_sma200": 3.07,
+      "buy_signal_now": false
+    },
+    {
+      "rank": 5,
+      "ticker": "MPWR",
+      "rsi2": 33.64,
+      "close": 1435.27,
+      "sma200": 1353.92,
+      "pct_over_sma200": 6.01,
+      "buy_signal_now": false
+    },
+    {
+      "rank": 6,
+      "ticker": "EL",
+      "rsi2": 36.36,
+      "close": 104.07,
+      "sma200": 91.13,
+      "pct_over_sma200": 14.2,
+      "buy_signal_now": false
+    },
+    {
+      "rank": 7,
+      "ticker": "AMD",
+      "rsi2": 36.81,
+      "close": 481.1,
+      "sma200": 458.08,
+      "pct_over_sma200": 5.03,
+      "buy_signal_now": false
+    },
+    {
+      "rank": 8,
+      "ticker": "HAS",
+      "rsi2": 37.12,
+      "close": 107.53,
+      "sma200": 95.2,
+      "pct_over_sma200": 12.96,
+      "buy_signal_now": false
+    },
+    {
+      "rank": 9,
+      "ticker": "ULTA",
+      "rsi2": 37.51,
+      "close": 612.46,
+      "sma200": 546.89,
+      "pct_over_sma200": 11.99,
+      "buy_signal_now": false
+    },
+    {
+      "rank": 10,
+      "ticker": "HST",
+      "rsi2": 39.33,
+      "close": 23.99,
+      "sma200": 22.57,
+      "pct_over_sma200": 6.29,
+      "buy_signal_now": false
+    },
+    {
+      "rank": 11,
+      "ticker": "CVNA",
+      "rsi2": 40.44,
+      "close": 80.65,
+      "sma200": 68.78,
+      "pct_over_sma200": 17.25,
+      "buy_signal_now": false
+    },
+    {
+      "rank": 12,
+      "ticker": "SWKS",
+      "rsi2": 41.93,
+      "close": 78.44,
+      "sma200": 71.78,
+      "pct_over_sma200": 9.28,
+      "buy_signal_now": false
+    },
+    {
+      "rank": 13,
+      "ticker": "NXPI",
+      "rsi2": 43.02,
+      "close": 267.52,
+      "sma200": 250.27,
+      "pct_over_sma200": 6.89,
+      "buy_signal_now": false
+    },
+    {
+      "rank": 14,
+      "ticker": "DLTR",
+      "rsi2": 45.09,
+      "close": 147.31,
+      "sma200": 120.43,
+      "pct_over_sma200": 22.32,
+      "buy_signal_now": false
+    },
+    {
+      "rank": 15,
+      "ticker": "RCL",
+      "rsi2": 46.24,
+      "close": 309.44,
+      "sma200": 285.92,
+      "pct_over_sma200": 8.23,
+      "buy_signal_now": false
+    },
+    {
+      "rank": 16,
+      "ticker": "BBY",
+      "rsi2": 48.45,
+      "close": 92.65,
+      "sma200": 80.01,
+      "pct_over_sma200": 15.8,
+      "buy_signal_now": false
+    },
+    {
+      "rank": 17,
+      "ticker": "VTRS",
+      "rsi2": 50.56,
+      "close": 19.58,
+      "sma200": 16.73,
+      "pct_over_sma200": 17.02,
+      "buy_signal_now": false
+    },
+    {
+      "rank": 18,
+      "ticker": "INCY",
+      "rsi2": 51.34,
+      "close": 114.94,
+      "sma200": 111.37,
+      "pct_over_sma200": 3.2,
+      "buy_signal_now": false
+    },
+    {
+      "rank": 19,
+      "ticker": "CCL",
+      "rsi2": 52.43,
+      "close": 30.51,
+      "sma200": 26.69,
+      "pct_over_sma200": 14.33,
+      "buy_signal_now": false
+    },
+    {
+      "rank": 20,
+      "ticker": "TXN",
+      "rsi2": 53.15,
+      "close": 293.69,
+      "sma200": 272.41,
+      "pct_over_sma200": 7.81,
+      "buy_signal_now": false
+    }
+  ]
+}
