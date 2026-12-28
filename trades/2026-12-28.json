@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T21:05:06+00:00",
+  "trades": [
+    {
+      "time": "2026-12-28T14:34:46.374159",
+      "type": "BUY",
+      "ticker": "NCLH",
+      "price": 18.46,
+      "amount": 2195.0
+    },
+    {
+      "time": "2026-12-28T14:39:04.510133",
+      "type": "SELL",
+      "ticker": "NCLH",
+      "price": 18.46,
+      "amount": 1925.0
+    },
+    {
+      "time": "2026-12-28T14:40:14.266457",
+      "type": "BUY",
+      "ticker": "NCLH",
+      "price": 18.46,
+      "amount": 2194.0
+    },
+    {
+      "time": "2026-12-28T14:40:19.420576",
+      "type": "BUY",
+      "ticker": "RCL",
+      "price": 309.77,
+      "amount": 130.0
+    },
+    {
+      "time": "2026-12-28T14:41:21.910379",
+      "type": "SELL",
+      "ticker": "RCL",
+      "price": 309.77,
+      "amount": 130.0
+    },
+    {
+      "time": "2026-12-28T14:41:24.581882",
+      "type": "SELL",
+      "ticker": "NCLH",
+      "price": 18.46,
+      "amount": 2194.0
+    },
+    {
+      "time": "2026-12-28T14:42:33.607811",
+      "type": "BUY",
+      "ticker": "NCLH",
+      "price": 18.46,
+      "amount": 2193.0
+    },
+    {
+      "time": "2026-12-28T14:42:38.236490",
+      "type": "BUY",
+      "ticker": "RCL",
+      "price": 309.77,
+      "amount": 130.0
+    },
+    {
+      "time": "2026-12-28T14:43:40.551842",
+      "type": "SELL",
+      "ticker": "RCL",
+      "price": 309.77,
+      "amount": 114.0
+    },
+    {
+      "time": "2026-12-28T14:43:43.219949",
+      "type": "SELL",
+      "ticker": "NCLH",
+      "price": 18.46,
+      "amount": 2193.0
+    },
+    {
+      "time": "2026-12-28T14:44:52.252427",
+      "type": "BUY",
+      "ticker": "NCLH",
+      "price": 18.46,
+      "amount": 2192.0
+    },
+    {
+      "time": "2026-12-28T14:52:27.898308",
+      "type": "BUY",
+      "ticker": "ULTA",
+      "price": 615.51,
+      "amount": 65.0
+    },
+    {
+      "time": "2026-12-28T14:53:32.234830",
+      "type": "SELL",
+      "ticker": "ULTA",
+      "price": 614.91,
+      "amount": 65.0
+    },
+    {
+      "time": "2026-12-28T14:57:55.568824",
+      "type": "BUY",
+      "ticker": "ULTA",
+      "price": 610.91,
+      "amount": 66.0
+    },
+    {
+      "time": "2026-12-28T14:58:59.359206",
+      "type": "SELL",
+      "ticker": "ULTA",
+      "price": 610.93,
+      "amount": 66.0
+    },
+    {
+      "time": "2026-12-28T15:00:11.117644",
+      "type": "BUY",
+      "ticker": "ULTA",
+      "price": 612.68,
+      "amount": 66.0
+    },
+    {
+      "time": "2026-12-28T15:01:17.341799",
+      "type": "SELL",
+      "ticker": "ULTA",
+      "price": 611.55,
+      "amount": 66.0
+    },
+    {
+      "time": "2026-12-28T16:42:37.383850",
+      "type": "BUY",
+      "ticker": "ULTA",
+      "price": 609.52,
+      "amount": 66.0
+    }
+  ]
+}
