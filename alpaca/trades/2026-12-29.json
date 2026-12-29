@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T20:50:41+00:00",
+  "trades": [
+    {
+      "ts": "2026-12-29T14:32:18",
+      "symbol": "NCLH",
+      "side": "buy",
+      "qty": 275.3228,
+      "price": 17.69,
+      "notional": 4870.46,
+      "reason": "RSI2 8.8",
+      "entry_date": "2026-12-29",
+      "entry_price": 17.69,
+      "pnl_usd": null,
+      "ret_pct": null,
+      "days_held": null,
+      "ai_decision": "ERROR",
+      "order_id": "6feded58-5c62-4abb-9beb-bab7a5c89c4a"
+    },
+    {
+      "ts": "2026-12-29T14:32:20",
+      "symbol": "MRNA",
+      "side": "buy",
+      "qty": 20.4255,
+      "price": 238.45,
+      "notional": 4870.46,
+      "reason": "RSI2 9.8",
+      "entry_date": "2026-12-29",
+      "entry_price": 238.45,
+      "pnl_usd": null,
+      "ret_pct": null,
+      "days_held": null,
+      "ai_decision": "ERROR",
+      "order_id": "e52eb4f6-01a3-421e-abd7-2329a1cc6bb5"
+    }
+  ]
+}
