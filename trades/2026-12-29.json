@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T21:05:13+00:00",
+  "trades": [
+    {
+      "time": "2026-12-29T14:30:50.268065",
+      "type": "BUY",
+      "ticker": "MRNA",
+      "price": 234.92,
+      "amount": 172.0
+    },
+    {
+      "time": "2026-12-29T14:36:22.730414",
+      "type": "BUY",
+      "ticker": "LDOS",
+      "price": 138.55,
+      "amount": 292.0
+    },
+    {
+      "time": "2026-12-29T14:38:33.617384",
+      "type": "BUY",
+      "ticker": "CCL",
+      "price": 29.93,
+      "amount": 1353.0
+    },
+    {
+      "time": "2026-12-29T14:40:45.126047",
+      "type": "BUY",
+      "ticker": "RCL",
+      "price": 302.39,
+      "amount": 133.0
+    },
+    {
+      "time": "2026-12-29T14:45:03.890443",
+      "type": "SELL",
+      "ticker": "ULTA",
+      "price": 615.0,
+      "amount": 66.0
+    },
+    {
+      "time": "2026-12-29T14:47:23.374175",
+      "type": "BUY",
+      "ticker": "ULTA",
+      "price": 604.39,
+      "amount": 67.0
+    },
+    {
+      "time": "2026-12-29T14:51:45.089550",
+      "type": "BUY",
+      "ticker": "EL",
+      "price": 102.11,
+      "amount": 396.0
+    },
+    {
+      "time": "2026-12-29T14:51:48.120185",
+      "type": "BUY",
+      "ticker": "VTRS",
+      "price": 19.39,
+      "amount": 2090.0
+    },
+    {
+      "time": "2026-12-29T15:09:07.830328",
+      "type": "SELL",
+      "ticker": "LDOS",
+      "price": 139.65,
+      "amount": 292.0
+    },
+    {
+      "time": "2026-12-29T15:22:16.339564",
+      "type": "BUY",
+      "ticker": "INCY",
+      "price": 113.4,
+      "amount": 356.0
+    },
+    {
+      "time": "2026-12-29T16:16:31.910890",
+      "type": "SELL",
+      "ticker": "MRNA",
+      "price": 248.8,
+      "amount": 172.0
+    },
+    {
+      "time": "2026-12-29T18:33:20.848799",
+      "type": "BUY",
+      "ticker": "TSLA",
+      "price": 384.75,
+      "amount": 105.0
+    },
+    {
+      "time": "2026-12-29T18:43:15.242142",
+      "type": "BUY",
+      "ticker": "TDY",
+      "price": 665.18,
+      "amount": 60.0
+    },
+    {
+      "time": "2026-12-29T19:20:13.765902",
+      "type": "SELL",
+      "ticker": "INCY",
+      "price": 114.34,
+      "amount": 356.0
+    },
+    {
+      "time": "2026-12-29T19:29:00.307739",
+      "type": "BUY",
+      "ticker": "CVNA",
+      "price": 79.36,
+      "amount": 511.0
+    }
+  ]
+}
