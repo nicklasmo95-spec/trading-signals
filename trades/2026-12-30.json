@@ -1,0 +1,223 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T21:05:27+00:00",
+  "trades": [
+    {
+      "time": "2026-12-30T14:31:01.081566",
+      "type": "SELL",
+      "ticker": "ULTA",
+      "price": 608.3,
+      "amount": 67.0
+    },
+    {
+      "time": "2026-12-30T14:31:07.178101",
+      "type": "BUY",
+      "ticker": "BAX",
+      "price": 25.9,
+      "amount": 1571.0
+    },
+    {
+      "time": "2026-12-30T14:32:18.945638",
+      "type": "BUY",
+      "ticker": "META",
+      "price": 722.07,
+      "amount": 56.0
+    },
+    {
+      "time": "2026-12-30T14:35:40.131718",
+      "type": "BUY",
+      "ticker": "RKT",
+      "price": 15.22,
+      "amount": 2674.0
+    },
+    {
+      "time": "2026-12-30T14:45:36.664288",
+      "type": "SELL",
+      "ticker": "RCL",
+      "price": 306.76,
+      "amount": 133.0
+    },
+    {
+      "time": "2026-12-30T14:45:40.135452",
+      "type": "SELL",
+      "ticker": "TDY",
+      "price": 670.93,
+      "amount": 60.0
+    },
+    {
+      "time": "2026-12-30T14:47:53.623017",
+      "type": "SELL",
+      "ticker": "VTRS",
+      "price": 19.44,
+      "amount": 2090.0
+    },
+    {
+      "time": "2026-12-30T14:51:13.117637",
+      "type": "SELL",
+      "ticker": "TSLA",
+      "price": 389.07,
+      "amount": 105.0
+    },
+    {
+      "time": "2026-12-30T14:54:36.217340",
+      "type": "BUY",
+      "ticker": "VTRS",
+      "price": 19.45,
+      "amount": 2088.0
+    },
+    {
+      "time": "2026-12-30T14:55:42.036273",
+      "type": "SELL",
+      "ticker": "VTRS",
+      "price": 19.45,
+      "amount": 2088.0
+    },
+    {
+      "time": "2026-12-30T14:56:51.840427",
+      "type": "BUY",
+      "ticker": "VTRS",
+      "price": 19.43,
+      "amount": 2090.0
+    },
+    {
+      "time": "2026-12-30T14:57:57.658231",
+      "type": "SELL",
+      "ticker": "VTRS",
+      "price": 19.43,
+      "amount": 2090.0
+    },
+    {
+      "time": "2026-12-30T14:58:02.469461",
+      "type": "BUY",
+      "ticker": "EW",
+      "price": 105.89,
+      "amount": 383.0
+    },
+    {
+      "time": "2026-12-30T14:59:08.130173",
+      "type": "SELL",
+      "ticker": "EW",
+      "price": 105.95,
+      "amount": 383.0
+    },
+    {
+      "time": "2026-12-30T14:59:13.002420",
+      "type": "BUY",
+      "ticker": "VTRS",
+      "price": 19.4,
+      "amount": 2092.0
+    },
+    {
+      "time": "2026-12-30T15:00:19.733175",
+      "type": "SELL",
+      "ticker": "VTRS",
+      "price": 19.41,
+      "amount": 2092.0
+    },
+    {
+      "time": "2026-12-30T15:00:24.693757",
+      "type": "BUY",
+      "ticker": "EW",
+      "price": 105.88,
+      "amount": 383.0
+    },
+    {
+      "time": "2026-12-30T15:01:31.846157",
+      "type": "SELL",
+      "ticker": "EW",
+      "price": 105.85,
+      "amount": 383.0
+    },
+    {
+      "time": "2026-12-30T15:01:36.603732",
+      "type": "BUY",
+      "ticker": "VTRS",
+      "price": 19.37,
+      "amount": 2094.0
+    },
+    {
+      "time": "2026-12-30T15:02:44.854272",
+      "type": "BUY",
+      "ticker": "EW",
+      "price": 105.68,
+      "amount": 383.0
+    },
+    {
+      "time": "2026-12-30T15:03:50.989923",
+      "type": "SELL",
+      "ticker": "EW",
+      "price": 105.68,
+      "amount": 383.0
+    },
+    {
+      "time": "2026-12-30T15:05:01.066500",
+      "type": "BUY",
+      "ticker": "EW",
+      "price": 105.45,
+      "amount": 384.0
+    },
+    {
+      "time": "2026-12-30T15:07:13.489195",
+      "type": "SELL",
+      "ticker": "EW",
+      "price": 105.56,
+      "amount": 384.0
+    },
+    {
+      "time": "2026-12-30T15:08:23.677313",
+      "type": "BUY",
+      "ticker": "EW",
+      "price": 105.48,
+      "amount": 384.0
+    },
+    {
+      "time": "2026-12-30T15:36:54.071924",
+      "type": "BUY",
+      "ticker": "TSLA",
+      "price": 388.11,
+      "amount": 104.0
+    },
+    {
+      "time": "2026-12-30T16:04:34.096155",
+      "type": "BUY",
+      "ticker": "ABNB",
+      "price": 181.79,
+      "amount": 223.0
+    },
+    {
+      "time": "2026-12-30T16:35:42.600262",
+      "type": "BUY",
+      "ticker": "J",
+      "price": 144.46,
+      "amount": 280.0
+    },
+    {
+      "time": "2026-12-30T16:49:01.452141",
+      "type": "BUY",
+      "ticker": "HAS",
+      "price": 105.07,
+      "amount": 385.0
+    },
+    {
+      "time": "2026-12-30T18:12:03.827293",
+      "type": "BUY",
+      "ticker": "HSIC",
+      "price": 84.85,
+      "amount": 476.0
+    },
+    {
+      "time": "2026-12-30T18:36:28.110544",
+      "type": "BUY",
+      "ticker": "RMD",
+      "price": 237.65,
+      "amount": 170.0
+    },
+    {
+      "time": "2026-12-30T20:41:40.445617",
+      "type": "SELL",
+      "ticker": "CCL",
+      "price": 30.2,
+      "amount": 1353.0
+    }
+  ]
+}
