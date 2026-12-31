@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T21:05:45+00:00",
+  "trades": [
+    {
+      "time": "2026-12-31T14:30:16.212448",
+      "type": "SELL",
+      "ticker": "NCLH",
+      "price": 17.97,
+      "amount": 2192.0
+    },
+    {
+      "time": "2026-12-31T14:30:21.672632",
+      "type": "SELL",
+      "ticker": "TSLA",
+      "price": 387.65,
+      "amount": 104.0
+    },
+    {
+      "time": "2026-12-31T14:30:27.888962",
+      "type": "BUY",
+      "ticker": "HD",
+      "price": 324.53,
+      "amount": 124.0
+    },
+    {
+      "time": "2026-12-31T14:30:30.788394",
+      "type": "BUY",
+      "ticker": "MAS",
+      "price": 76.34,
+      "amount": 530.0
+    },
+    {
+      "time": "2026-12-31T14:30:33.803219",
+      "type": "BUY",
+      "ticker": "ARES",
+      "price": 127.38,
+      "amount": 317.0
+    },
+    {
+      "time": "2026-12-31T14:30:37.342423",
+      "type": "BUY",
+      "ticker": "GPN",
+      "price": 87.26,
+      "amount": 463.0
+    },
+    {
+      "time": "2026-12-31T14:30:42.819060",
+      "type": "BUY",
+      "ticker": "IR",
+      "price": 83.73,
+      "amount": 483.0
+    },
+    {
+      "time": "2026-12-31T14:30:45.698486",
+      "type": "BUY",
+      "ticker": "TDY",
+      "price": 663.8,
+      "amount": 60.0
+    },
+    {
+      "time": "2026-12-31T14:30:50.901381",
+      "type": "BUY",
+      "ticker": "CCI",
+      "price": 89.16,
+      "amount": 453.0
+    },
+    {
+      "time": "2026-12-31T14:32:01.403553",
+      "type": "BUY",
+      "ticker": "SHW",
+      "price": 337.26,
+      "amount": 119.0
+    },
+    {
+      "time": "2026-12-31T14:45:21.908554",
+      "type": "SELL",
+      "ticker": "TDY",
+      "price": 665.87,
+      "amount": 60.0
+    },
+    {
+      "time": "2026-12-31T14:45:28.144238",
+      "type": "BUY",
+      "ticker": "VRTX",
+      "price": 518.0,
+      "amount": 77.0
+    },
+    {
+      "time": "2026-12-31T14:47:38.830930",
+      "type": "SELL",
+      "ticker": "RKT",
+      "price": 14.36,
+      "amount": 2346.0
+    },
+    {
+      "time": "2026-12-31T14:47:46.762022",
+      "type": "BUY",
+      "ticker": "TDY",
+      "price": 669.59,
+      "amount": 59.0
+    },
+    {
+      "time": "2026-12-31T14:48:53.926809",
+      "type": "SELL",
+      "ticker": "TDY",
+      "price": 669.59,
+      "amount": 59.0
+    },
+    {
+      "time": "2026-12-31T14:48:58.818794",
+      "type": "BUY",
+      "ticker": "FTV",
+      "price": 63.8,
+      "amount": 629.0
+    },
+    {
+      "time": "2026-12-31T15:34:37.912641",
+      "type": "SELL",
+      "ticker": "CVNA",
+      "price": 75.98,
+      "amount": 448.0
+    },
+    {
+      "time": "2026-12-31T15:34:46.279129",
+      "type": "BUY",
+      "ticker": "RVTY",
+      "price": 155.53,
+      "amount": 258.0
+    }
+  ]
+}
