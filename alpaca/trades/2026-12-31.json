@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T20:50:16+00:00",
+  "trades": [
+    {
+      "ts": "2026-12-31T14:32:06",
+      "symbol": "CVNA",
+      "side": "buy",
+      "qty": 63.2859,
+      "price": 76.74,
+      "notional": 4856.56,
+      "reason": "RSI2 3.4",
+      "entry_date": "2026-12-31",
+      "entry_price": 76.74,
+      "pnl_usd": null,
+      "ret_pct": null,
+      "days_held": null,
+      "ai_decision": "ERROR",
+      "order_id": "bdfb5e47-692a-4430-8061-b4068c41714c"
+    },
+    {
+      "ts": "2026-12-31T14:32:08",
+      "symbol": "EW",
+      "side": "buy",
+      "qty": 46.6394,
+      "price": 104.13,
+      "notional": 4856.56,
+      "reason": "RSI2 3.6",
+      "entry_date": "2026-12-31",
+      "entry_price": 104.13,
+      "pnl_usd": null,
+      "ret_pct": null,
+      "days_held": null,
+      "ai_decision": "ERROR",
+      "order_id": "a5be38ce-2aac-4eaa-9629-ab9b95c1a3f8"
+    }
+  ]
+}
